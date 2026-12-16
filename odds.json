@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:23:06.118610+00:00",
+  "updatedAt": "2026-12-16T18:10:20.702213+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -170,7 +170,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WWLWL",
-        "away": "WDWWD"
+        "away": "WWDWW"
       }
     },
     {
@@ -200,7 +200,7 @@
       "provider": null,
       "form": {
         "home": "WLLLL",
-        "away": "WDWWD"
+        "away": "WWDWW"
       }
     },
     {
@@ -533,7 +533,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WDLLW",
-        "away": "WDWWD"
+        "away": "WWDWW"
       }
     },
     {
@@ -721,7 +721,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WDWWD",
+        "home": "WWDWW",
         "away": "DDLDL"
       }
     },
@@ -976,7 +976,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WDWWD",
+        "home": "WWDWW",
         "away": "WDWDW"
       }
     },
