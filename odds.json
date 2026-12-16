@@ -1,5 +1,646 @@
 {
-  "updatedAt": null,
-  "matches": [],
-  "status": "source_not_configured"
+  "updatedAt": "2026-12-16T11:42:39.085019+00:00",
+  "calendarSource": "ESPN",
+  "matches": [
+    {
+      "id": "401876367",
+      "league": "Ligue 1",
+      "home": "Brest",
+      "away": "Marseille",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+      "date": "2027-01-02T16:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876363",
+      "league": "Ligue 1",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+      "date": "2027-01-02T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876364",
+      "league": "Ligue 1",
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "date": "2027-01-02T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876361",
+      "league": "Ligue 1",
+      "home": "Toulouse",
+      "away": "Angers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+      "date": "2027-01-02T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876360",
+      "league": "Ligue 1",
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+      "date": "2027-01-02T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876366",
+      "league": "Ligue 1",
+      "home": "Le Mans",
+      "away": "Lyon",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+      "date": "2027-01-03T14:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876365",
+      "league": "Ligue 1",
+      "home": "Lille",
+      "away": "Strasbourg",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+      "date": "2027-01-03T16:15Z",
+      "odds": {}
+    },
+    {
+      "id": "401876362",
+      "league": "Ligue 1",
+      "home": "Paris FC",
+      "away": "Le Havre AC",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+      "date": "2027-01-03T16:15Z",
+      "odds": {}
+    },
+    {
+      "id": "401876359",
+      "league": "Ligue 1",
+      "home": "Lens",
+      "away": "Paris Saint-Germain",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "date": "2027-01-03T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876355",
+      "league": "Ligue 1",
+      "home": "Marseille",
+      "away": "Lille",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "date": "2027-01-15T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876358",
+      "league": "Ligue 1",
+      "home": "Angers",
+      "away": "Paris Saint-Germain",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "date": "2027-01-16T16:15Z",
+      "odds": {}
+    },
+    {
+      "id": "401876357",
+      "league": "Ligue 1",
+      "home": "AJ Auxerre",
+      "away": "Troyes",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+      "date": "2027-01-16T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876353",
+      "league": "Ligue 1",
+      "home": "Nice",
+      "away": "Le Havre AC",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+      "date": "2027-01-16T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876351",
+      "league": "Ligue 1",
+      "home": "Stade Rennais",
+      "away": "Lens",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "date": "2027-01-16T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876350",
+      "league": "Ligue 1",
+      "home": "Strasbourg",
+      "away": "Le Mans",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+      "date": "2027-01-16T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876352",
+      "league": "Ligue 1",
+      "home": "Paris FC",
+      "away": "Toulouse",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "date": "2027-01-17T14:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876354",
+      "league": "Ligue 1",
+      "home": "AS Monaco",
+      "away": "Brest",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+      "date": "2027-01-17T16:15Z",
+      "odds": {}
+    },
+    {
+      "id": "401876356",
+      "league": "Ligue 1",
+      "home": "Lyon",
+      "away": "Lorient",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "date": "2027-01-17T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401915364",
+      "league": "Ligue des champions",
+      "home": "Bodo/Glimt",
+      "away": "Atlético Madrid",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+      "date": "2027-01-19T17:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401915363",
+      "league": "Ligue des champions",
+      "home": "Galatasaray",
+      "away": "Feyenoord Rotterdam",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+      "date": "2027-01-19T17:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401915362",
+      "league": "Ligue des champions",
+      "home": "AEK Athens",
+      "away": "AS Roma",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "date": "2027-01-19T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915279",
+      "league": "Ligue des champions",
+      "home": "Aston Villa",
+      "away": "Borussia Dortmund",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "date": "2027-01-19T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915278",
+      "league": "Ligue des champions",
+      "home": "FC Porto",
+      "away": "Slavia Prague",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+      "date": "2027-01-19T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915360",
+      "league": "Ligue des champions",
+      "home": "Internazionale",
+      "away": "Liverpool",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "date": "2027-01-19T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915361",
+      "league": "Ligue des champions",
+      "home": "Lille",
+      "away": "Slovan Bratislava",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+      "date": "2027-01-19T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915280",
+      "league": "Ligue des champions",
+      "home": "Real Madrid",
+      "away": "LASK Linz",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+      "date": "2027-01-19T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915359",
+      "league": "Ligue des champions",
+      "home": "VfB Stuttgart",
+      "away": "Club Brugge",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+      "date": "2027-01-19T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915277",
+      "league": "Ligue des champions",
+      "home": "Fenerbahce",
+      "away": "Villarreal",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+      "date": "2027-01-20T17:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401915358",
+      "league": "Ligue des champions",
+      "home": "Sabah FK",
+      "away": "Napoli",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "date": "2027-01-20T17:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401915273",
+      "league": "Ligue des champions",
+      "home": "Como",
+      "away": "Paris Saint-Germain",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "date": "2027-01-20T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915274",
+      "league": "Ligue des champions",
+      "home": "Lens",
+      "away": "Manchester City",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "date": "2027-01-20T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915357",
+      "league": "Ligue des champions",
+      "home": "Manchester United",
+      "away": "Bayern Munich",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+      "date": "2027-01-20T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915276",
+      "league": "Ligue des champions",
+      "home": "RB Leipzig",
+      "away": "Shakhtar Donetsk",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+      "date": "2027-01-20T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915275",
+      "league": "Ligue des champions",
+      "home": "Real Betis",
+      "away": "Arsenal",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "date": "2027-01-20T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915356",
+      "league": "Ligue des champions",
+      "home": "Sporting CP",
+      "away": "Barcelona",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "date": "2027-01-20T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915272",
+      "league": "Ligue des champions",
+      "home": "Viking FK",
+      "away": "PSV Eindhoven",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+      "date": "2027-01-20T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876341",
+      "league": "Ligue 1",
+      "home": "Troyes",
+      "away": "AS Monaco",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+      "date": "2027-01-22T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876346",
+      "league": "Ligue 1",
+      "home": "Lille",
+      "away": "Paris FC",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+      "date": "2027-01-23T16:15Z",
+      "odds": {}
+    },
+    {
+      "id": "401876348",
+      "league": "Ligue 1",
+      "home": "Le Mans",
+      "away": "Angers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+      "date": "2027-01-23T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876347",
+      "league": "Ligue 1",
+      "home": "Lens",
+      "away": "Brest",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+      "date": "2027-01-23T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876344",
+      "league": "Ligue 1",
+      "home": "Paris Saint-Germain",
+      "away": "AJ Auxerre",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "date": "2027-01-23T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876342",
+      "league": "Ligue 1",
+      "home": "Toulouse",
+      "away": "Nice",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+      "date": "2027-01-23T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401876349",
+      "league": "Ligue 1",
+      "home": "Le Havre AC",
+      "away": "Stade Rennais",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+      "date": "2027-01-24T14:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876345",
+      "league": "Ligue 1",
+      "home": "Lorient",
+      "away": "Marseille",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+      "date": "2027-01-24T16:15Z",
+      "odds": {}
+    },
+    {
+      "id": "401876343",
+      "league": "Ligue 1",
+      "home": "Strasbourg",
+      "away": "Lyon",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+      "date": "2027-01-24T19:45Z",
+      "odds": {}
+    },
+    {
+      "id": "401915346",
+      "league": "Ligue des champions",
+      "home": "Arsenal",
+      "away": "Sabah FK",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915354",
+      "league": "Ligue des champions",
+      "home": "AS Roma",
+      "away": "Lille",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915347",
+      "league": "Ligue des champions",
+      "home": "Atlético Madrid",
+      "away": "Fenerbahce",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915264",
+      "league": "Ligue des champions",
+      "home": "Barcelona",
+      "away": "Como",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915348",
+      "league": "Ligue des champions",
+      "home": "Bayern Munich",
+      "away": "Real Betis",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915265",
+      "league": "Ligue des champions",
+      "home": "Borussia Dortmund",
+      "away": "AEK Athens",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915266",
+      "league": "Ligue des champions",
+      "home": "Club Brugge",
+      "away": "Bodo/Glimt",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915271",
+      "league": "Ligue des champions",
+      "home": "Feyenoord Rotterdam",
+      "away": "RB Leipzig",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915355",
+      "league": "Ligue des champions",
+      "home": "LASK Linz",
+      "away": "FC Porto",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915353",
+      "league": "Ligue des champions",
+      "home": "Liverpool",
+      "away": "Lens",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915352",
+      "league": "Ligue des champions",
+      "home": "Manchester City",
+      "away": "Sporting CP",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915268",
+      "league": "Ligue des champions",
+      "home": "Napoli",
+      "away": "Viking FK",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915267",
+      "league": "Ligue des champions",
+      "home": "Paris Saint-Germain",
+      "away": "Galatasaray",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915350",
+      "league": "Ligue des champions",
+      "home": "PSV Eindhoven",
+      "away": "VfB Stuttgart",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915270",
+      "league": "Ligue des champions",
+      "home": "Shakhtar Donetsk",
+      "away": "Real Madrid",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915351",
+      "league": "Ligue des champions",
+      "home": "Slavia Prague",
+      "away": "Aston Villa",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915269",
+      "league": "Ligue des champions",
+      "home": "Slovan Bratislava",
+      "away": "Internazionale",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401915349",
+      "league": "Ligue des champions",
+      "home": "Villarreal",
+      "away": "Manchester United",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "date": "2027-01-27T20:00Z",
+      "odds": {}
+    },
+    {
+      "id": "401876339",
+      "league": "Ligue 1",
+      "home": "Brest",
+      "away": "Strasbourg",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+      "date": "2027-01-29T19:45Z",
+      "odds": {}
+    }
+  ]
 }
