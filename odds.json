@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:42:39.085019+00:00",
+  "updatedAt": "2026-12-16T11:54:54.104508+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -10,7 +10,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
       "date": "2027-01-02T16:00Z",
-      "odds": {}
+      "odds": {
+        "1": 2.6,
+        "N": 3.6,
+        "2": 2.5
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "LLWWW",
+        "away": "DDWWW"
+      }
     },
     {
       "id": "401876363",
@@ -20,7 +29,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "date": "2027-01-02T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 1.95,
+        "N": 3.65,
+        "2": 3.6
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "LDWWW",
+        "away": "LLWLW"
+      }
     },
     {
       "id": "401876364",
@@ -30,7 +48,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
       "date": "2027-01-02T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 1.71,
+        "N": 3.7,
+        "2": 4.7
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WWLDW",
+        "away": "DDLDL"
+      }
     },
     {
       "id": "401876361",
@@ -40,7 +67,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
       "date": "2027-01-02T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 1.5,
+        "N": 4.5,
+        "2": 5.75
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "DLWDW",
+        "away": "WLLLL"
+      }
     },
     {
       "id": "401876360",
@@ -50,7 +86,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
       "date": "2027-01-02T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 3.45,
+        "N": 3.7,
+        "2": 1.95
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WLLWL",
+        "away": "WWWLL"
+      }
     },
     {
       "id": "401876366",
@@ -60,7 +105,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
       "date": "2027-01-03T14:00Z",
-      "odds": {}
+      "odds": {
+        "1": 3.8,
+        "N": 3.6,
+        "2": 1.91
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "LDWWD",
+        "away": "DDWLD"
+      }
     },
     {
       "id": "401876365",
@@ -70,7 +124,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "date": "2027-01-03T16:15Z",
-      "odds": {}
+      "odds": {
+        "1": 1.87,
+        "N": 3.55,
+        "2": 3.9
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "LWDLW",
+        "away": "LLWLL"
+      }
     },
     {
       "id": "401876362",
@@ -80,7 +143,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "date": "2027-01-03T16:15Z",
-      "odds": {}
+      "odds": {
+        "1": 1.34,
+        "N": 5.0,
+        "2": 8.0
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "LDLWW",
+        "away": "WWLLL"
+      }
     },
     {
       "id": "401876359",
@@ -90,7 +162,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "date": "2027-01-03T19:45Z",
-      "odds": {}
+      "odds": {
+        "1": 4.5,
+        "N": 4.5,
+        "2": 1.59
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WWLWL",
+        "away": "WDWWD"
+      }
     },
     {
       "id": "401876355",
@@ -100,7 +181,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "date": "2027-01-15T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DDWWW",
+        "away": "LWDLW"
+      }
     },
     {
       "id": "401876358",
@@ -110,7 +196,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "date": "2027-01-16T16:15Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WLLLL",
+        "away": "WDWWD"
+      }
     },
     {
       "id": "401876357",
@@ -120,7 +211,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
       "date": "2027-01-16T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DDLDL",
+        "away": "WLLWL"
+      }
     },
     {
       "id": "401876353",
@@ -130,7 +226,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "date": "2027-01-16T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LLWLW",
+        "away": "WWLLL"
+      }
     },
     {
       "id": "401876351",
@@ -140,7 +241,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "date": "2027-01-16T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLL",
+        "away": "WWLWL"
+      }
     },
     {
       "id": "401876350",
@@ -150,7 +256,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "date": "2027-01-16T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LLWLL",
+        "away": "LDWWD"
+      }
     },
     {
       "id": "401876352",
@@ -160,7 +271,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
       "date": "2027-01-17T14:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LDLWW",
+        "away": "DLWDW"
+      }
     },
     {
       "id": "401876354",
@@ -170,7 +286,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
       "date": "2027-01-17T16:15Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LDWWW",
+        "away": "LLWWW"
+      }
     },
     {
       "id": "401876356",
@@ -180,7 +301,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
       "date": "2027-01-17T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DDWLD",
+        "away": "WWLDW"
+      }
     },
     {
       "id": "401915364",
@@ -190,7 +316,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
       "date": "2027-01-19T17:45Z",
-      "odds": {}
+      "odds": {
+        "1": 3.3,
+        "N": 3.8,
+        "2": 2.0
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WLWWW",
+        "away": "DDLLW"
+      }
     },
     {
       "id": "401915363",
@@ -200,7 +335,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
       "date": "2027-01-19T17:45Z",
-      "odds": {}
+      "odds": {
+        "1": 1.62,
+        "N": 4.4,
+        "2": 4.5
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WDWDW",
+        "away": "LLLDL"
+      }
     },
     {
       "id": "401915362",
@@ -210,7 +354,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
       "date": "2027-01-19T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 4.0,
+        "N": 4.1,
+        "2": 1.74
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WDWLW",
+        "away": "LDLWD"
+      }
     },
     {
       "id": "401915279",
@@ -220,7 +373,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
       "date": "2027-01-19T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 2.0,
+        "N": 3.7,
+        "2": 3.35
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WDDWD",
+        "away": "WWWLL"
+      }
     },
     {
       "id": "401915278",
@@ -230,7 +392,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
       "date": "2027-01-19T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 1.54,
+        "N": 4.4,
+        "2": 5.25
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WWDWW",
+        "away": "WLLDL"
+      }
     },
     {
       "id": "401915360",
@@ -240,7 +411,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "date": "2027-01-19T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 2.25,
+        "N": 3.85,
+        "2": 2.7
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "DLDWW",
+        "away": "DLLWD"
+      }
     },
     {
       "id": "401915361",
@@ -250,7 +430,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
       "date": "2027-01-19T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 1.11,
+        "N": 8.5,
+        "2": 17.0
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "LWDLW",
+        "away": "LLLLL"
+      }
     },
     {
       "id": "401915280",
@@ -260,7 +449,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
       "date": "2027-01-19T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 1.1,
+        "N": 11.0,
+        "2": 16.0
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WWDWL",
+        "away": "WDWDL"
+      }
     },
     {
       "id": "401915359",
@@ -270,7 +468,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
       "date": "2027-01-19T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 1.91,
+        "N": 4.1,
+        "2": 3.25
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "DLLWD",
+        "away": "WLLLW"
+      }
     },
     {
       "id": "401915277",
@@ -280,7 +487,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
       "date": "2027-01-20T17:45Z",
-      "odds": {}
+      "odds": {
+        "1": 2.2,
+        "N": 3.7,
+        "2": 2.85
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "DDDWW",
+        "away": "LWWWW"
+      }
     },
     {
       "id": "401915358",
@@ -290,7 +506,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
       "date": "2027-01-20T17:45Z",
-      "odds": {}
+      "odds": {
+        "1": 6.5,
+        "N": 5.25,
+        "2": 1.37
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "LLLLW",
+        "away": "DWLDD"
+      }
     },
     {
       "id": "401915273",
@@ -300,7 +525,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "date": "2027-01-20T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 3.2,
+        "N": 3.7,
+        "2": 2.05
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WDLLW",
+        "away": "WDWWD"
+      }
     },
     {
       "id": "401915274",
@@ -310,7 +544,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
       "date": "2027-01-20T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 6.0,
+        "N": 5.25,
+        "2": 1.39
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WWLWL",
+        "away": "WDLDW"
+      }
     },
     {
       "id": "401915357",
@@ -320,7 +563,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
       "date": "2027-01-20T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 3.1,
+        "N": 4.0,
+        "2": 2.0
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "LDWLL",
+        "away": "LLWWD"
+      }
     },
     {
       "id": "401915276",
@@ -330,7 +582,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
       "date": "2027-01-20T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 1.51,
+        "N": 4.7,
+        "2": 5.25
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "LDLWD",
+        "away": "WLLLW"
+      }
     },
     {
       "id": "401915275",
@@ -340,7 +601,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "date": "2027-01-20T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 4.0,
+        "N": 3.75,
+        "2": 1.8
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WDDWW",
+        "away": "DLDDD"
+      }
     },
     {
       "id": "401915356",
@@ -350,7 +620,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
       "date": "2027-01-20T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 4.8,
+        "N": 4.8,
+        "2": 1.54
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "WDWLD",
+        "away": "WWWWW"
+      }
     },
     {
       "id": "401915272",
@@ -360,7 +639,16 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
       "date": "2027-01-20T20:00Z",
-      "odds": {}
+      "odds": {
+        "1": 2.75,
+        "N": 4.0,
+        "2": 2.2
+      },
+      "provider": "DraftKings",
+      "form": {
+        "home": "DWWWL",
+        "away": "WDWWL"
+      }
     },
     {
       "id": "401876341",
@@ -370,7 +658,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
       "date": "2027-01-22T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WLLWL",
+        "away": "LDWWW"
+      }
     },
     {
       "id": "401876346",
@@ -380,7 +673,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
       "date": "2027-01-23T16:15Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LWDLW",
+        "away": "LDLWW"
+      }
     },
     {
       "id": "401876348",
@@ -390,7 +688,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
       "date": "2027-01-23T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LDWWD",
+        "away": "WLLLL"
+      }
     },
     {
       "id": "401876347",
@@ -400,7 +703,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
       "date": "2027-01-23T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWLWL",
+        "away": "LLWWW"
+      }
     },
     {
       "id": "401876344",
@@ -410,7 +718,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
       "date": "2027-01-23T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WDWWD",
+        "away": "DDLDL"
+      }
     },
     {
       "id": "401876342",
@@ -420,7 +733,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "date": "2027-01-23T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DLWDW",
+        "away": "LLWLW"
+      }
     },
     {
       "id": "401876349",
@@ -430,7 +748,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
       "date": "2027-01-24T14:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWLLL",
+        "away": "WWWLL"
+      }
     },
     {
       "id": "401876345",
@@ -440,7 +763,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
       "date": "2027-01-24T16:15Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWLDW",
+        "away": "DDWWW"
+      }
     },
     {
       "id": "401876343",
@@ -450,7 +778,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
       "date": "2027-01-24T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LLWLL",
+        "away": "DDWLD"
+      }
     },
     {
       "id": "401915346",
@@ -460,7 +793,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DLDDD",
+        "away": "LLLLW"
+      }
     },
     {
       "id": "401915354",
@@ -470,7 +808,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LDLWD",
+        "away": "LWDLW"
+      }
     },
     {
       "id": "401915347",
@@ -480,7 +823,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DDLLW",
+        "away": "DDDWW"
+      }
     },
     {
       "id": "401915264",
@@ -490,7 +838,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWWW",
+        "away": "WDLLW"
+      }
     },
     {
       "id": "401915348",
@@ -500,7 +853,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LLWWD",
+        "away": "WDDWW"
+      }
     },
     {
       "id": "401915265",
@@ -510,7 +868,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLL",
+        "away": "WDWLW"
+      }
     },
     {
       "id": "401915266",
@@ -520,7 +883,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WLLLW",
+        "away": "WLWWW"
+      }
     },
     {
       "id": "401915271",
@@ -530,7 +898,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LLLDL",
+        "away": "LDLWD"
+      }
     },
     {
       "id": "401915355",
@@ -540,7 +913,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WDWDL",
+        "away": "WWDWW"
+      }
     },
     {
       "id": "401915353",
@@ -550,7 +928,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DLLWD",
+        "away": "WWLWL"
+      }
     },
     {
       "id": "401915352",
@@ -560,7 +943,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WDLDW",
+        "away": "WDWLD"
+      }
     },
     {
       "id": "401915268",
@@ -570,7 +958,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DWLDD",
+        "away": "DWWWL"
+      }
     },
     {
       "id": "401915267",
@@ -580,7 +973,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WDWWD",
+        "away": "WDWDW"
+      }
     },
     {
       "id": "401915350",
@@ -590,7 +988,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WDWWL",
+        "away": "DLLWD"
+      }
     },
     {
       "id": "401915270",
@@ -600,7 +1003,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WLLLW",
+        "away": "WWDWL"
+      }
     },
     {
       "id": "401915351",
@@ -610,7 +1018,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WLLDL",
+        "away": "WDDWD"
+      }
     },
     {
       "id": "401915269",
@@ -620,7 +1033,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LLLLL",
+        "away": "DLDWW"
+      }
     },
     {
       "id": "401915349",
@@ -630,7 +1048,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "date": "2027-01-27T20:00Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LWWWW",
+        "away": "LDWLL"
+      }
     },
     {
       "id": "401876339",
@@ -640,7 +1063,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "date": "2027-01-29T19:45Z",
-      "odds": {}
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LLWWW",
+        "away": "LLWLL"
+      }
     }
   ]
 }
