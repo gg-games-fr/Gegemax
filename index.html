@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101010"><title>Gégémax • Club virtuel</title>
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101010"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png"><title>Gégémax • Club virtuel</title>
 <style>
 *{box-sizing:border-box}body{background:#101010;color:#fafaff;margin:auto;max-width:870px;font:15px/1.45 system-ui,sans-serif;padding:0 16px 115px;--mint:#ffd52e;--dim:#babab5;color-scheme:dark}button,input{font:inherit;color:inherit;background:#292929;border:0;border-radius:13px;font-weight:650;min-height:44px;padding:10px 13px;cursor:pointer}button:active{transform:scale(.97)}input{width:100%;font-size:16px;cursor:text}header,.row,nav,.teams,.actions{display:flex;align-items:center;justify-content:space-between;gap:8px}header{padding:18px 0}.brand{font:bold italic 24px Arial;letter-spacing:-1.6px}.green,.brand span,summary{color:var(--mint)}small,.muted{color:var(--dim);font-size:13px}h2,h3,p{margin:12px 0}h2{font-size:21px;letter-spacing:-.6px}.hero{background:linear-gradient(115deg,#ffe779,#ffc400);border-radius:24px;padding:19px;color:#191606;position:relative;overflow:hidden}.hero strong{display:block;font-size:34px;letter-spacing:-1.5px}.hero svg{position:absolute;right:-10px;top:0;height:100%;width:43%}.hero div{position:relative;width:65%;font-size:13px;font-weight:650}.tag{font-weight:750;font-size:11px;letter-spacing:1.2px;text-transform:uppercase}.grid{display:grid;gap:13px;align-items:start}article,dialog{background:#1c1c1c;border:1px solid #33332f;border-radius:21px;padding:16px;overflow-wrap:anywhere}nav{background:#181818f7;position:fixed;bottom:0;left:0;right:0;border-top:1px solid #363636;padding:7px max(5px,calc((100% - 800px)/2)) calc(7px + env(safe-area-inset-bottom));z-index:3}nav button{background:none;color:var(--dim);font-size:12px;flex:1;padding:5px}nav svg{display:block;margin:0 auto 4px}nav .on{color:var(--mint)}.teams{margin:15px 0;font-size:14px}.team,.actions button{flex:1;text-align:center;min-width:0}.team img,.badge{display:block;margin:0 auto 6px;width:50px;height:50px;object-fit:contain}.badge{background:#373e59;border-radius:50%;line-height:50px}.actions button{padding:11px 3px}.price{color:var(--mint);font-size:16px}.price small{margin-right:7px}.primary,.chips .on{background:var(--mint);color:#181400}.primary{width:100%;margin-top:14px}.chips{display:flex;gap:7px;margin:12px 0;overflow:auto}.chips button{font-size:13px;white-space:nowrap;flex:1;padding:8px}summary{cursor:pointer;padding:15px 0 0;font-weight:650;font-size:14px}details p{font-size:14px;color:#d9dce9}.bar{display:flex;border-radius:9px;overflow:hidden;margin:12px 0;height:9px}.bar i{background:var(--mint)}.bar i+i{background:#f39a46}.bar i:last-child{background:#bcbcbc}.line{padding:12px 0;border-bottom:1px solid #353535}.loss{color:#ff9eae}.purple{color:#f9d958}dialog{width:min(96%,440px);max-height:90dvh;color:white;margin:auto auto 1vh;padding:20px}dialog::backdrop{background:#050611c9;backdrop-filter:blur(4px)}button:disabled{opacity:.5}footer{margin-top:17px;font-size:12px;color:var(--dim)}@media(min-width:710px){.grid{grid-template-columns:1fr 1fr}.hero{padding:26px}.hero svg{right:4%}dialog{margin:auto}}
 
@@ -25,9 +25,11 @@ summary::-webkit-details-marker{display:none}summary:after{content:"";height:7px
 nav .on svg{background:var(--mint);color:#111;width:48px;height:29px;padding:4px;border-radius:18px}
 nav svg{height:29px}nav button{font-weight:600}
 @media(max-width:355px){body{padding-inline:10px}.brand{font-size:19px}.hero div{font-size:12px}.tools button{font-size:12px}.leagues button{font-size:12px}}
+.played{display:inline-flex;align-items:center;gap:4px;background:#ffd52e;color:#171717;font-size:11px;font-weight:800;padding:4px 8px;border-radius:20px;white-space:nowrap}
+#install{width:100%;margin-bottom:14px;color:#ffd52e}
 </style>
 <header><div class="brand"><span class="mark">G<svg width="13" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M1 14L12 3M3 3H12V12" stroke="currentColor" fill="none" stroke-width="2.6"/></svg></span>GÉGÉ <span>MAX</span></div><button id="cash" onclick="go(3)"></button></header>
-<main id="app"></main><footer id="info"></footer><nav id="nav"></nav><dialog id="sheet"></dialog>
+<button id="install" hidden>Installer Gégémax</button><main id="app"></main><footer id="info"></footer><nav id="nav"></nav><dialog id="sheet"></dialog>
 <script>
 const $=id=>document.getElementById(id),keys=['1','N','2'],money=n=>(n/100).toLocaleString('fr-FR',{style:'currency',currency:'EUR'}),fmt=x=>x.toFixed(2).replace('.',','),date=x=>new Date(x).toLocaleString('fr-FR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 let feed=window.snapshot||{matches:[]},page=0,filter=0,pricedOnly=false,q='',bets=[],saved=true
@@ -68,10 +70,14 @@ function team(e,k){
  const name=esc(e[k]),url=e[k+'Logo']
  return `<b class="team"><img alt="" src="${esc(window.logos?.[url]||url)}" onerror="this.hidden=true;this.style.display='none';this.nextSibling.style.display='block'"><span class="badge" style="display:none">${name.slice(0,3)}</span>${name}</b>`
 }
+function played(e){
+ const found=bets.some(b=>!b.void&&(b.eventId!=null?String(b.eventId)===String(e.id):b.match===esc(e.home)+' – '+esc(e.away)&&Date.parse(b.date)===Date.parse(e.date)))
+ return found?`<span class="played"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M6 12l4 4 8-8"/></svg>Parié</span>`:'<small style="font-weight:850;font-style:italic">VS</small>'
+}
 function list(){
  const rows=feed.matches.map((e,i)=>({e,i})).filter(({e})=>Date.parse(e.date)>Date.now()&&(!filter||e.league===['','Ligue 1','Ligue des champions'][filter])&&(!pricedOnly||e.provider)&&(e.home+' '+e.away).toLowerCase().includes(q.toLowerCase()))
  $('count').textContent=rows.length+' match'+(rows.length===1?'':'s')
- $('list').innerHTML=rows.map(({e,i})=>`<article><div class="row"><small class="purple tag">${esc(e.league)}</small><small>${date(e.date)}</small></div><div class="teams">${team(e,'home')}<small style="font-weight:850;font-style:italic">VS</small>${team(e,'away')}</div>${e.provider?`<div class="actions">${keys.map(k=>`<button class="price" onclick="slip(${i},'${k}')"><small>${k}</small>${fmt(e.odds[k])}</button>`).join('')}</div>`:'<small>Cotes à venir</small>'}<details ${page?'open':''}><summary>Analyse du match</summary>${analysis(e)}</details></article>`).join('')||'Aucune rencontre pour ce filtre.'
+ $('list').innerHTML=rows.map(({e,i})=>`<article><div class="row"><small class="purple tag">${esc(e.league)}</small><small>${date(e.date)}</small></div><div class="teams">${team(e,'home')}${played(e)}${team(e,'away')}</div>${e.provider?`<div class="actions">${keys.map(k=>`<button class="price" onclick="slip(${i},'${k}')"><small>${k}</small>${fmt(e.odds[k])}</button>`).join('')}</div>`:'<small>Cotes à venir</small>'}<details ${page?'open':''}><summary>Analyse du match</summary>${analysis(e)}</details></article>`).join('')||'Aucune rencontre pour ce filtre.'
 }
 function go(n){
  page=n;scrollTo(0,0);draw()
@@ -89,7 +95,7 @@ function popup(title,body){
 }
 const payout=b=>Math.round(b.stake*Math.round(b.odds*100)/100)
 function slip(i,k){
- const e=feed.matches[i],b={match:esc(e.home)+' – '+esc(e.away),pick:esc([e.home,'Nul',e.away][keys.indexOf(k)]),k,odds:e.odds[k],date:e.date,prob:probabilities(e)}
+ const e=feed.matches[i],b={eventId:e.id,match:esc(e.home)+' – '+esc(e.away),pick:esc([e.home,'Nul',e.away][keys.indexOf(k)]),k,odds:e.odds[k],date:e.date,prob:probabilities(e)}
  popup('Mon ticket',`<p>${b.match}</p><div class="row"><b>${b.pick}</b><b class="green">× ${fmt(b.odds)}</b></div><p><label for="amount">Mise virtuelle en €</label> · ${money(balance())} dispo</p><input inputmode="decimal" id="amount" value="10"><div class="chips">${[5,10,20,50].map(n=>`<button onclick="$('amount').value=${n};$('amount').oninput()">${n} €</button>`).join('')}</div><div id="gain"></div><p><label><input style="width:22px;min-height:20px;vertical-align:middle" type="checkbox" id="express"> Mode express · tirage fictif</label></p><small>En express, chaque ticket a son propre tirage selon les probabilités du marché. Sinon, saisis le score réel après le match.</small><button class="primary" id="place"></button>`)
  function check(){
  const raw=$('amount').value.trim().replace(',','.')
@@ -135,5 +141,18 @@ async function load(){
  if(!window.snapshot)try{const r=await fetch('./odds.json',{cache:'no-store'});if(r.ok)feed=await r.json()}catch{}
  draw()
 }
+if(!window.snapshot){
+ if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)
+ window.addEventListener('beforeinstallprompt',event=>{
+  event.preventDefault()
+  const button=$('install')
+  button.hidden=false
+  button.onclick=()=>{button.hidden=true;event.prompt()}
+ })
+ window.addEventListener('appinstalled',()=>{$('install').hidden=true})
+}
+window.addEventListener('storage',event=>{
+ if(event.key===key){bets=JSON.parse(event.newValue||'[]');$('sheet').close();draw()}
+})
 load();if(!window.snapshot)setInterval(load,900000)
 </script></html>

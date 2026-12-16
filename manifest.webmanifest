@@ -1,0 +1,9 @@
+{
+ "name":"Gégémax • Club virtuel","short_name":"Gégémax","lang":"fr",
+ "id":"./","start_url":"./","scope":"./","display":"standalone",
+ "theme_color":"#101010","background_color":"#101010",
+ "icons":[
+ {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+ {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
+ ]
+}
