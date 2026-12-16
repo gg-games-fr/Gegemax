@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:00:35.353941+00:00",
+  "updatedAt": "2026-12-16T16:43:52.297003+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -125,9 +125,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "date": "2027-01-03T16:15Z",
       "odds": {
-        "1": 1.87,
-        "N": 3.55,
-        "2": 3.9
+        "1": 1.95,
+        "N": 3.5,
+        "2": 3.75
       },
       "provider": "DraftKings",
       "form": {
