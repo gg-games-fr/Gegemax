@@ -46,7 +46,7 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
 matches=sorted({r["id"]:r for r in rows}.values(),key=lambda r:r["date"])
 if not matches: raise RuntimeError("No fixtures returned; keeping previous data")
 history_path=Path("advice.json")
-history=json.loads(history_path.read_text()) if history_path.exists() else {}
+history=json.loads(history_path.read_text()) if history_path.exists() else (json.loads(Path("odds.json").read_text()).get("advice",{}) if Path("odds.json").exists() else {})
 for m in matches:
     if m["id"] in history or not m["provider"]: continue
     f=m["form"]
