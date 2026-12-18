@@ -44,6 +44,10 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
             return []
     rows=[r for group in pool.map(safe,jobs) for r in group]
 matches=sorted({r["id"]:r for r in rows}.values(),key=lambda r:r["date"])
+if not any(m["league"]=="Coupe de France" for m in matches) and Path("odds.json").exists():
+    previous=json.loads(Path("odds.json").read_text()).get("matches",[])
+    matches.extend(m for m in previous if m["league"]=="Coupe de France" and dt.datetime.fromisoformat(m["date"].replace("Z","+00:00"))>now)
+    matches.sort(key=lambda m:dt.datetime.fromisoformat(m["date"].replace("Z","+00:00")))
 if not matches: raise RuntimeError("No fixtures returned; keeping previous data")
 history_path=Path("advice.json")
 history=json.loads(history_path.read_text()) if history_path.exists() else (json.loads(Path("odds.json").read_text()).get("advice",{}) if Path("odds.json").exists() else {})
