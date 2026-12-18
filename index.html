@@ -74,7 +74,7 @@ function played(e){
  const found=bets.some(b=>!b.void&&(b.eventId!=null?String(b.eventId)===String(e.id):b.match===esc(e.home)+' – '+esc(e.away)&&Date.parse(b.date)===Date.parse(e.date)))
  return found?`<span class="played"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M6 12l4 4 8-8"/></svg>Parié</span>`:'<small style="font-weight:850;font-style:italic">VS</small>'
 }
-function advice(e){const b=feed.advice?.[e.id];if(!b)return '<small>Aucun choix du modèle enregistré.</small>';return '<p class="green"><b>★ Choix Gégémax : '+esc(b.pick)+' · '+fmt(b.odds)+'</b><br><small>'+esc(b.reason)+' · '+esc(b.provider)+' · mise fictive 5 €</small></p>'}
+function advice(e){const b=feed.advice?.[e.id];if(!b)return e.provider&&['home','away'].every(k=>(e.form?.[k]||'').length>=3)?'<small>◇ Abstention Gégémax · critères non satisfaits</small>':'<small>◷ En attente de cotes ou de statistiques</small>';return '<p class="green"><b>★ Choix Gégémax : '+esc(b.pick)+' · '+fmt(b.odds)+'</b><br><small>'+esc(b.reason)+' · '+esc(b.provider)+' · mise fictive 5 €</small></p>'}
 function list(){
  const rows=feed.matches.map((e,i)=>({e,i})).filter(({e})=>Date.parse(e.date)>Date.now()&&(!filter||e.league===['','Ligue 1','Ligue des champions','Coupe de France'][filter])&&(!pricedOnly||e.provider)&&(e.home+' '+e.away).toLowerCase().includes(q.toLowerCase()))
  $('count').textContent=rows.length+' match'+(rows.length===1?'':'s')
