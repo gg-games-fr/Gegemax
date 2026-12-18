@@ -74,10 +74,11 @@ function played(e){
  const found=bets.some(b=>!b.void&&(b.eventId!=null?String(b.eventId)===String(e.id):b.match===esc(e.home)+' – '+esc(e.away)&&Date.parse(b.date)===Date.parse(e.date)))
  return found?`<span class="played"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M6 12l4 4 8-8"/></svg>Parié</span>`:'<small style="font-weight:850;font-style:italic">VS</small>'
 }
+function advice(e){const b=feed.advice?.[e.id];if(!b)return '<small>Aucun choix du modèle enregistré.</small>';return '<p class="green"><b>★ Choix Gégémax : '+esc(b.pick)+' · '+fmt(b.odds)+'</b><br><small>'+esc(b.reason)+' · '+esc(b.provider)+' · mise fictive 5 €</small></p>'}
 function list(){
- const rows=feed.matches.map((e,i)=>({e,i})).filter(({e})=>Date.parse(e.date)>Date.now()&&(!filter||e.league===['','Ligue 1','Ligue des champions'][filter])&&(!pricedOnly||e.provider)&&(e.home+' '+e.away).toLowerCase().includes(q.toLowerCase()))
+ const rows=feed.matches.map((e,i)=>({e,i})).filter(({e})=>Date.parse(e.date)>Date.now()&&(!filter||e.league===['','Ligue 1','Ligue des champions','Coupe de France'][filter])&&(!pricedOnly||e.provider)&&(e.home+' '+e.away).toLowerCase().includes(q.toLowerCase()))
  $('count').textContent=rows.length+' match'+(rows.length===1?'':'s')
- $('list').innerHTML=rows.map(({e,i})=>`<article><div class="row"><small class="purple tag">${esc(e.league)}</small><small>${date(e.date)}</small></div><div class="teams">${team(e,'home')}${played(e)}${team(e,'away')}</div>${e.provider?`<div class="actions">${keys.map(k=>`<button class="price" onclick="slip(${i},'${k}')"><small>${k}</small>${fmt(e.odds[k])}</button>`).join('')}</div>`:'<small>Cotes à venir</small>'}<details ${page?'open':''}><summary>Analyse du match</summary>${analysis(e)}</details></article>`).join('')||'Aucune rencontre pour ce filtre.'
+ $('list').innerHTML=rows.map(({e,i})=>`<article><div class="row"><small class="purple tag">${esc(e.league)}</small><small>${date(e.date)}</small></div><div class="teams">${team(e,'home')}${played(e)}${team(e,'away')}</div>${e.provider?`<div class="actions">${keys.map(k=>`<button class="price" onclick="slip(${i},'${k}')"><small>${k}</small>${fmt(e.odds[k])}</button>`).join('')}</div>`:'<small>Cotes à venir</small>'}${advice(e)}<details ${page?'open':''}><summary>Analyse du match</summary>${analysis(e)}</details></article>`).join('')||'Aucune rencontre pour ce filtre.'
 }
 function go(n){
  page=n;scrollTo(0,0);draw()
@@ -85,7 +86,7 @@ function go(n){
 function draw(){
  $('cash').textContent=money(balance())
  $('nav').innerHTML=['Matchs','Analyses','Mes paris','Solde'].map((t,i)=>`<button class="${i===page?'on':''}" onclick="go(${i})"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="${icons[i]}"/></svg>${t}</button>`).join('')
- $('app').innerHTML=(page===0||page===3?hero():'')+(page<2?`<div class="row heading"><h2>${page?'Analyses':'À l’affiche'}</h2><button aria-label="Recherche" onclick="$('find').hidden=!$('find').hidden;$('find').focus()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg></button></div><input id="find" type="search" placeholder="Une équipe…" value="${esc(q)}" ${q?'':'hidden'} oninput="q=this.value;list()"><div class="chips leagues">${['Toutes','Ligue 1','Champions'].map((t,i)=>`<button aria-pressed="${filter===i}" onclick="filter=${i};draw()" class="${filter===i?'on':''}">${t}</button>`).join('')}</div><div class="row tools"><button role="switch" aria-checked="${pricedOnly}" onclick="pricedOnly=!pricedOnly;draw()"><span class="switch"></span>Avec cotes uniquement</button><small id="count"></small></div><div id="list" class="grid"></div>`:page===2?tickets():ledger())
+ $('app').innerHTML=(page===0||page===3?hero():'')+(page<2?`<div class="row heading"><h2>${page?'Analyses':'À l’affiche'}</h2><button aria-label="Recherche" onclick="$('find').hidden=!$('find').hidden;$('find').focus()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg></button></div><input id="find" type="search" placeholder="Une équipe…" value="${esc(q)}" ${q?'':'hidden'} oninput="q=this.value;list()"><div class="chips leagues">${['Toutes','Ligue 1','Champions','Coupe de France'].map((t,i)=>`<button aria-pressed="${filter===i}" onclick="filter=${i};draw()" class="${filter===i?'on':''}">${t}</button>`).join('')}</div><div class="row tools"><button role="switch" aria-checked="${pricedOnly}" onclick="pricedOnly=!pricedOnly;draw()"><span class="switch"></span>Avec cotes uniquement</button><small id="count"></small></div><div id="list" class="grid"></div>`:page===2?tickets():ledger())
  if(page<2)list()
  $('info').textContent=(saved?'Sauvegarde locale sur ce navigateur. ':'Attention, session temporaire. ')+(window.snapshot?'Copie fixe. ':'')+'ESPN · DraftKings · '+(feed.updatedAt?date(feed.updatedAt):'Données indisponibles')+' · Argent fictif uniquement.'
 }
@@ -132,10 +133,11 @@ function settle(i){
  if(confirm('Score définitif '+h+' – '+a+' ?'))finish(+h>+a?'1':+h<+a?'2':'N',h+' – '+a)
  }
 }
+function adviceLedger(){const a=Object.values(feed.advice||{}),done=a.filter(b=>Number.isFinite(b.net)),net=done.reduce((s,b)=>s+b.net,0);return '<h2>Simulation des conseils Gégémax</h2><article><small>Capital de référence indépendant : 500 € · mise fixe 5 €</small><h2 class="'+(net<0?'loss':'green')+'">'+money(50000+net)+'</h2><p>Bilan net : '+money(net)+' · '+done.length+' réglés · '+(a.length-done.length)+' en attente</p>'+a.map(b=>'<div class="line">'+esc(b.match)+' · ★ '+esc(b.pick)+' × '+fmt(b.odds)+'<br><small>'+(Number.isFinite(b.net)?money(b.net):'En attente de résultat vérifié')+'</small></div>').join('')+'<small>Simulation prospective, distincte de tes paris personnels. Aucun résultat garanti.</small></article>'}
 function ledger(){
  const entries=bets.flatMap(b=>[...(b.done?[[b.done,b.void?'Remboursement':b.paid?'Gain avec mise':'Pari perdu',b.paid,b.match]]:[]),[b.at,'Mise',-b.stake,b.match]]).sort((a,b)=>b[0]-a[0])
  entries.push([0,'Capital initial',50000,'Club virtuel'])
- return '<h2>Historique</h2><article>'+entries.map(([t,label,n,m])=>`<div class="row line"><div><b>${label}</b><br><small>${m}<br>${t?date(t):''}</small></div><b style="white-space:nowrap" class="${n<0?'loss':'green'}">${n>0?'+':''}${money(n)}</b></div>`).join('')+'</article>'
+ return adviceLedger()+'<h2>Historique</h2><article>'+entries.map(([t,label,n,m])=>`<div class="row line"><div><b>${label}</b><br><small>${m}<br>${t?date(t):''}</small></div><b style="white-space:nowrap" class="${n<0?'loss':'green'}">${n>0?'+':''}${money(n)}</b></div>`).join('')+'</article>'
 }
 async function load(){
  if(!window.snapshot)try{const r=await fetch('./odds.json',{cache:'no-store'});if(r.ok)feed=await r.json()}catch{}
