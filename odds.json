@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:21:40.853609+00:00",
+  "updatedAt": "2026-12-18T19:15:41.190711+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -30,8 +30,8 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png",
       "date": "2026-12-18T19:45Z",
       "odds": {
-        "1": 3.35,
-        "N": 3.35,
+        "1": 3.3,
+        "N": 3.4,
         "2": 2.05
       },
       "provider": "DraftKings",
@@ -79,9 +79,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png",
       "date": "2026-12-18T19:45Z",
       "odds": {
-        "1": 2.85,
-        "N": 3.2,
-        "2": 2.4
+        "1": 3.25,
+        "N": 3.3,
+        "2": 2.15
       },
       "provider": "DraftKings",
       "form": {
@@ -98,9 +98,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
       "date": "2026-12-18T20:00Z",
       "odds": {
-        "1": 8.0,
-        "N": 4.8,
-        "2": 1.33
+        "1": 8.5,
+        "N": 4.9,
+        "2": 1.32
       },
       "provider": "DraftKings",
       "form": {
@@ -520,7 +520,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WLDWW",
-        "away": "LLWLW"
+        "away": "WLLWL"
       }
     },
     {
@@ -557,7 +557,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "DLWDW",
+        "home": "LDLWD",
         "away": "WLLLL"
       }
     },
@@ -977,7 +977,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "DDDWW",
+        "home": "DWDDW",
         "away": "LWWWW"
       }
     },
@@ -1310,7 +1310,7 @@
       "provider": null,
       "form": {
         "home": "DDDLL",
-        "away": "DDDWW"
+        "away": "DWDDW"
       }
     },
     {
