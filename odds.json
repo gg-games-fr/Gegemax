@@ -12,8 +12,8 @@
       "date": "2027-01-02T16:00Z",
       "odds": {
         "1": 2.6,
-        "N": 3.6,
-        "2": 2.5
+        "2": 2.5,
+        "N": 3.6
       },
       "provider": "DraftKings",
       "form": {
@@ -31,8 +31,8 @@
       "date": "2027-01-02T20:00Z",
       "odds": {
         "1": 1.95,
-        "N": 3.65,
-        "2": 3.6
+        "2": 3.6,
+        "N": 3.65
       },
       "provider": "DraftKings",
       "form": {
@@ -50,8 +50,8 @@
       "date": "2027-01-02T20:00Z",
       "odds": {
         "1": 1.71,
-        "N": 3.7,
-        "2": 4.7
+        "2": 4.7,
+        "N": 3.7
       },
       "provider": "DraftKings",
       "form": {
@@ -69,8 +69,8 @@
       "date": "2027-01-02T20:00Z",
       "odds": {
         "1": 1.5,
-        "N": 4.5,
-        "2": 5.75
+        "2": 5.75,
+        "N": 4.5
       },
       "provider": "DraftKings",
       "form": {
@@ -88,8 +88,8 @@
       "date": "2027-01-02T20:00Z",
       "odds": {
         "1": 3.45,
-        "N": 3.7,
-        "2": 1.95
+        "2": 1.95,
+        "N": 3.7
       },
       "provider": "DraftKings",
       "form": {
@@ -107,8 +107,8 @@
       "date": "2027-01-03T14:00Z",
       "odds": {
         "1": 3.8,
-        "N": 3.6,
-        "2": 1.91
+        "2": 1.91,
+        "N": 3.6
       },
       "provider": "DraftKings",
       "form": {
@@ -126,8 +126,8 @@
       "date": "2027-01-03T16:15Z",
       "odds": {
         "1": 1.95,
-        "N": 3.5,
-        "2": 3.75
+        "2": 3.75,
+        "N": 3.5
       },
       "provider": "DraftKings",
       "form": {
@@ -145,8 +145,8 @@
       "date": "2027-01-03T16:15Z",
       "odds": {
         "1": 1.34,
-        "N": 5.0,
-        "2": 8.0
+        "2": 8,
+        "N": 5
       },
       "provider": "DraftKings",
       "form": {
@@ -164,8 +164,8 @@
       "date": "2027-01-03T19:45Z",
       "odds": {
         "1": 4.5,
-        "N": 4.5,
-        "2": 1.59
+        "2": 1.59,
+        "N": 4.5
       },
       "provider": "DraftKings",
       "form": {
@@ -318,8 +318,8 @@
       "date": "2027-01-19T17:45Z",
       "odds": {
         "1": 3.3,
-        "N": 3.8,
-        "2": 2.0
+        "2": 2,
+        "N": 3.8
       },
       "provider": "DraftKings",
       "form": {
@@ -337,8 +337,8 @@
       "date": "2027-01-19T17:45Z",
       "odds": {
         "1": 1.62,
-        "N": 4.4,
-        "2": 4.5
+        "2": 4.5,
+        "N": 4.4
       },
       "provider": "DraftKings",
       "form": {
@@ -355,9 +355,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
       "date": "2027-01-19T20:00Z",
       "odds": {
-        "1": 4.0,
-        "N": 4.1,
-        "2": 1.74
+        "1": 4,
+        "2": 1.74,
+        "N": 4.1
       },
       "provider": "DraftKings",
       "form": {
@@ -374,9 +374,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
       "date": "2027-01-19T20:00Z",
       "odds": {
-        "1": 2.0,
-        "N": 3.7,
-        "2": 3.35
+        "1": 2,
+        "2": 3.35,
+        "N": 3.7
       },
       "provider": "DraftKings",
       "form": {
@@ -394,8 +394,8 @@
       "date": "2027-01-19T20:00Z",
       "odds": {
         "1": 1.54,
-        "N": 4.4,
-        "2": 5.25
+        "2": 5.25,
+        "N": 4.4
       },
       "provider": "DraftKings",
       "form": {
@@ -413,8 +413,8 @@
       "date": "2027-01-19T20:00Z",
       "odds": {
         "1": 2.25,
-        "N": 3.85,
-        "2": 2.7
+        "2": 2.7,
+        "N": 3.85
       },
       "provider": "DraftKings",
       "form": {
@@ -432,8 +432,8 @@
       "date": "2027-01-19T20:00Z",
       "odds": {
         "1": 1.11,
-        "N": 8.5,
-        "2": 17.0
+        "2": 17,
+        "N": 8.5
       },
       "provider": "DraftKings",
       "form": {
@@ -451,8 +451,8 @@
       "date": "2027-01-19T20:00Z",
       "odds": {
         "1": 1.1,
-        "N": 11.0,
-        "2": 16.0
+        "2": 16,
+        "N": 11
       },
       "provider": "DraftKings",
       "form": {
@@ -470,8 +470,8 @@
       "date": "2027-01-19T20:00Z",
       "odds": {
         "1": 1.91,
-        "N": 4.1,
-        "2": 3.25
+        "2": 3.25,
+        "N": 4.1
       },
       "provider": "DraftKings",
       "form": {
@@ -489,8 +489,8 @@
       "date": "2027-01-20T17:45Z",
       "odds": {
         "1": 2.2,
-        "N": 3.7,
-        "2": 2.85
+        "2": 2.85,
+        "N": 3.7
       },
       "provider": "DraftKings",
       "form": {
@@ -508,8 +508,8 @@
       "date": "2027-01-20T17:45Z",
       "odds": {
         "1": 6.5,
-        "N": 5.25,
-        "2": 1.37
+        "2": 1.37,
+        "N": 5.25
       },
       "provider": "DraftKings",
       "form": {
@@ -527,8 +527,8 @@
       "date": "2027-01-20T20:00Z",
       "odds": {
         "1": 3.2,
-        "N": 3.7,
-        "2": 2.05
+        "2": 2.05,
+        "N": 3.7
       },
       "provider": "DraftKings",
       "form": {
@@ -545,9 +545,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
       "date": "2027-01-20T20:00Z",
       "odds": {
-        "1": 6.0,
-        "N": 5.25,
-        "2": 1.39
+        "1": 6,
+        "2": 1.39,
+        "N": 5.25
       },
       "provider": "DraftKings",
       "form": {
@@ -565,8 +565,8 @@
       "date": "2027-01-20T20:00Z",
       "odds": {
         "1": 3.1,
-        "N": 4.0,
-        "2": 2.0
+        "2": 2,
+        "N": 4
       },
       "provider": "DraftKings",
       "form": {
@@ -584,8 +584,8 @@
       "date": "2027-01-20T20:00Z",
       "odds": {
         "1": 1.51,
-        "N": 4.7,
-        "2": 5.25
+        "2": 5.25,
+        "N": 4.7
       },
       "provider": "DraftKings",
       "form": {
@@ -602,9 +602,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "date": "2027-01-20T20:00Z",
       "odds": {
-        "1": 4.0,
-        "N": 3.75,
-        "2": 1.8
+        "1": 4,
+        "2": 1.8,
+        "N": 3.75
       },
       "provider": "DraftKings",
       "form": {
@@ -622,8 +622,8 @@
       "date": "2027-01-20T20:00Z",
       "odds": {
         "1": 4.8,
-        "N": 4.8,
-        "2": 1.54
+        "2": 1.54,
+        "N": 4.8
       },
       "provider": "DraftKings",
       "form": {
@@ -641,8 +641,8 @@
       "date": "2027-01-20T20:00Z",
       "odds": {
         "1": 2.75,
-        "N": 4.0,
-        "2": 2.2
+        "2": 2.2,
+        "N": 4
       },
       "provider": "DraftKings",
       "form": {
@@ -1190,5 +1190,150 @@
         "away": "LWDLW"
       }
     }
-  ]
+  ],
+  "advice": {
+    "401876359": {
+      "match": "Lens – Paris Saint-Germain",
+      "league": "Ligue 1",
+      "date": "2027-01-03T19:45Z",
+      "pick": "2",
+      "odds": 1.59,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401876360": {
+      "match": "Troyes – Stade Rennais",
+      "league": "Ligue 1",
+      "date": "2027-01-02T20:00Z",
+      "pick": "2",
+      "odds": 1.95,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401876361": {
+      "match": "Toulouse – Angers",
+      "league": "Ligue 1",
+      "date": "2027-01-02T20:00Z",
+      "pick": "1",
+      "odds": 1.5,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401876363": {
+      "match": "AS Monaco – Nice",
+      "league": "Ligue 1",
+      "date": "2027-01-02T20:00Z",
+      "pick": "1",
+      "odds": 1.95,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401876364": {
+      "match": "Lorient – AJ Auxerre",
+      "league": "Ligue 1",
+      "date": "2027-01-02T20:00Z",
+      "pick": "1",
+      "odds": 1.71,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401876365": {
+      "match": "Lille – Strasbourg",
+      "league": "Ligue 1",
+      "date": "2027-01-03T16:15Z",
+      "pick": "1",
+      "odds": 1.95,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401915272": {
+      "match": "Viking FK – PSV Eindhoven",
+      "league": "Ligue des champions",
+      "date": "2027-01-20T20:00Z",
+      "pick": "2",
+      "odds": 2.2,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401915273": {
+      "match": "Como – Paris Saint-Germain",
+      "league": "Ligue des champions",
+      "date": "2027-01-20T20:00Z",
+      "pick": "2",
+      "odds": 2.05,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401915278": {
+      "match": "FC Porto – Slavia Prague",
+      "league": "Ligue des champions",
+      "date": "2027-01-19T20:00Z",
+      "pick": "1",
+      "odds": 1.54,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401915280": {
+      "match": "Real Madrid – LASK Linz",
+      "league": "Ligue des champions",
+      "date": "2027-01-19T20:00Z",
+      "pick": "1",
+      "odds": 1.1,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401915356": {
+      "match": "Sporting CP – Barcelona",
+      "league": "Ligue des champions",
+      "date": "2027-01-20T20:00Z",
+      "pick": "2",
+      "odds": 1.54,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401915361": {
+      "match": "Lille – Slovan Bratislava",
+      "league": "Ligue des champions",
+      "date": "2027-01-19T20:00Z",
+      "pick": "1",
+      "odds": 1.11,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401915363": {
+      "match": "Galatasaray – Feyenoord Rotterdam",
+      "league": "Ligue des champions",
+      "date": "2027-01-19T17:45Z",
+      "pick": "1",
+      "odds": 1.62,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T14:00:00Z",
+      "reason": "Favori du marché et meilleure forme récente"
+    }
+  }
 }
