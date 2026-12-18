@@ -1,64 +1,7 @@
 {
-  "updatedAt": "2026-12-18T16:56:47.039510+00:00",
+  "updatedAt": "2026-12-18T17:39:37.002957+00:00",
   "calendarSource": "ESPN",
   "matches": [
-    {
-      "id": "401937565",
-      "league": "Coupe de France",
-      "home": "Nice",
-      "away": "Toulouse",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-      "date": "2026-12-18T17:00Z",
-      "odds": {
-        "1": 2.05,
-        "N": 3.75,
-        "2": 3.05
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "LLWLW",
-        "away": "DLWDW"
-      }
-    },
-    {
-      "id": "401937562",
-      "league": "Coupe de France",
-      "home": "Nimes",
-      "away": "AS Cannes",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7730.png",
-      "awayLogo": "",
-      "date": "2026-12-18T17:00Z",
-      "odds": {
-        "1": 2.55,
-        "N": 3.4,
-        "2": 2.5
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "WWLWL",
-        "away": "WWLWW"
-      }
-    },
-    {
-      "id": "401937597",
-      "league": "Coupe de France",
-      "home": "Stade de Reims",
-      "away": "Rouen",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3243.png",
-      "awayLogo": "",
-      "date": "2026-12-18T17:00Z",
-      "odds": {
-        "1": 1.62,
-        "N": 3.8,
-        "2": 5.0
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "DWWLW",
-        "away": "WWLLW"
-      }
-    },
     {
       "id": "401937569",
       "league": "Coupe de France",
