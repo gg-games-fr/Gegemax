@@ -140,8 +140,13 @@ function ledger(){
  return adviceLedger()+'<h2>Historique</h2><article>'+entries.map(([t,label,n,m])=>`<div class="row line"><div><b>${label}</b><br><small>${m}<br>${t?date(t):''}</small></div><b style="white-space:nowrap" class="${n<0?'loss':'green'}">${n>0?'+':''}${money(n)}</b></div>`).join('')+'</article>'
 }
 async function load(){
- if(!window.snapshot)try{const r=await fetch('./odds.json',{cache:'no-store'});if(r.ok)feed=await r.json()}catch{}
- draw()
+ let errors=[];
+ if(!window.snapshot){
+ const sources=['https://raw.githubusercontent.com/gg-games-fr/Gegemax/main/odds.json','./odds.json'];
+ for(const url of sources)try{const r=await fetch(url+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d.matches)||!d.matches.length)throw Error('Calendrier vide');feed=d;break}catch(e){errors.push(e.message)}
+ }
+ draw();
+ $('info').textContent+=' · '+feed.matches.length+' rencontres chargées'+(errors.length?' · '+errors.join('; '):'');
 }
 if(!window.snapshot){
  if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)
