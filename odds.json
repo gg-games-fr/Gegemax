@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:27:10.826019+00:00",
+  "updatedAt": "2026-12-18T16:14:11.529588+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -207,8 +207,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11880.png",
       "awayLogo": "",
       "date": "2026-12-19T14:30Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 1.87,
+        "N": 3.45,
+        "2": 3.7
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WWLLW",
         "away": "WWLWW"
