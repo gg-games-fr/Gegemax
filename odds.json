@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:19:53.075075+00:00",
+  "updatedAt": "2026-12-18T22:37:46.018880+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -432,7 +432,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "WWLDW",
+        "home": "WWWLD",
         "away": "DDLDL"
       }
     },
@@ -452,7 +452,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "LDLWD",
-        "away": "WLLLL"
+        "away": "LWLLL"
       }
     },
     {
@@ -509,7 +509,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "LWDLW",
-        "away": "LLWLL"
+        "away": "WLLWL"
       }
     },
     {
@@ -576,7 +576,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WLLLL",
+        "home": "LWLLL",
         "away": "WWDWW"
       }
     },
@@ -636,7 +636,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "LLWLL",
+        "home": "WLLWL",
         "away": "LDWWD"
       }
     },
@@ -682,7 +682,7 @@
       "provider": null,
       "form": {
         "home": "DDWLD",
-        "away": "WWLDW"
+        "away": "WWWLD"
       }
     },
     {
@@ -795,7 +795,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "DLDWW",
+        "home": "WDLDW",
         "away": "WDLLW"
       }
     },
@@ -948,7 +948,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "LDWLL",
-        "away": "LLWWD"
+        "away": "WLLWW"
       }
     },
     {
@@ -1069,7 +1069,7 @@
       "provider": null,
       "form": {
         "home": "LDWWD",
-        "away": "WLLLL"
+        "away": "LWLLL"
       }
     },
     {
@@ -1233,7 +1233,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "LLWWD",
+        "home": "WLLWW",
         "away": "WDDWW"
       }
     },
@@ -1414,7 +1414,7 @@
       "provider": null,
       "form": {
         "home": "LLLLL",
-        "away": "DLDWW"
+        "away": "WDLDW"
       }
     },
     {
@@ -1732,6 +1732,17 @@
       "provider": "DraftKings",
       "stake": 500,
       "at": "2026-12-18T14:18:34.810626+00:00",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401915357": {
+      "match": "Manchester United – Bayern Munich",
+      "league": "Ligue des champions",
+      "date": "2027-01-20T20:00Z",
+      "pick": "2",
+      "odds": 2.0,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-18T22:37:46.018880+00:00",
       "reason": "Favori du marché et meilleure forme récente"
     }
   }
