@@ -1,113 +1,7 @@
 {
-  "updatedAt": "2026-12-18T19:15:41.190711+00:00",
+  "updatedAt": "2026-12-18T20:39:06.033010+00:00",
   "calendarSource": "ESPN",
   "matches": [
-    {
-      "id": "401937569",
-      "league": "Coupe de France",
-      "home": "Bayonne",
-      "away": "Angers",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
-      "date": "2026-12-18T19:45Z",
-      "odds": {
-        "1": 3.85,
-        "N": 3.5,
-        "2": 1.87
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "WWDLW",
-        "away": "WLLLL"
-      }
-    },
-    {
-      "id": "401937571",
-      "league": "Coupe de France",
-      "home": "Clermont Foot",
-      "away": "Red Star FC 93",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png",
-      "date": "2026-12-18T19:45Z",
-      "odds": {
-        "1": 3.3,
-        "N": 3.4,
-        "2": 2.05
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "DLWLW",
-        "away": "DLWWW"
-      }
-    },
-    {
-      "id": "401937581",
-      "league": "Coupe de France",
-      "home": "Oberlauterbach",
-      "away": "Strasbourg",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-      "date": "2026-12-18T19:45Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WW",
-        "away": "LLWLL"
-      }
-    },
-    {
-      "id": "401937579",
-      "league": "Coupe de France",
-      "home": "Stade Bordelais",
-      "away": "Lorient",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-      "date": "2026-12-18T19:45Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WW",
-        "away": "WWLDW"
-      }
-    },
-    {
-      "id": "401937593",
-      "league": "Coupe de France",
-      "home": "Versailles 78",
-      "away": "Nantes",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10675.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png",
-      "date": "2026-12-18T19:45Z",
-      "odds": {
-        "1": 3.25,
-        "N": 3.3,
-        "2": 2.15
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "WWLWW",
-        "away": "DDWWW"
-      }
-    },
-    {
-      "id": "401937563",
-      "league": "Coupe de France",
-      "home": "Pontarlier",
-      "away": "Saint-Étienne",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
-      "date": "2026-12-18T20:00Z",
-      "odds": {
-        "1": 8.5,
-        "N": 4.9,
-        "2": 1.32
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "WWLLL",
-        "away": "DDWWW"
-      }
-    },
     {
       "id": "401937598",
       "league": "Coupe de France",
@@ -151,9 +45,9 @@
       "awayLogo": "",
       "date": "2026-12-19T14:30Z",
       "odds": {
-        "1": 1.87,
-        "N": 3.45,
-        "2": 3.7
+        "1": 1.95,
+        "N": 3.35,
+        "2": 3.45
       },
       "provider": "DraftKings",
       "form": {
@@ -200,9 +94,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17483.png",
       "date": "2026-12-19T14:30Z",
       "odds": {
-        "1": 4.5,
-        "N": 4.4,
-        "2": 1.54
+        "1": 4.4,
+        "N": 4.3,
+        "2": 1.57
       },
       "provider": "DraftKings",
       "form": {
@@ -249,9 +143,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "date": "2026-12-19T17:00Z",
       "odds": {
-        "1": 3.75,
+        "1": 3.65,
         "N": 4.0,
-        "2": 1.71
+        "2": 1.74
       },
       "provider": "DraftKings",
       "form": {
@@ -712,7 +606,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "LLWLW",
+        "home": "WLLWL",
         "away": "WWLLL"
       }
     },
@@ -758,7 +652,7 @@
       "provider": null,
       "form": {
         "home": "LDLWW",
-        "away": "DLWDW"
+        "away": "LDLWD"
       }
     },
     {
@@ -1219,8 +1113,8 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "DLWDW",
-        "away": "LLWLW"
+        "home": "LDLWD",
+        "away": "WLLWL"
       }
     },
     {
@@ -1595,7 +1489,7 @@
       "provider": null,
       "form": {
         "home": "LDWWD",
-        "away": "LLWLW"
+        "away": "WLLWL"
       }
     },
     {
@@ -1624,7 +1518,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "DLWDW",
+        "home": "LDLWD",
         "away": "WWLWL"
       }
     },
