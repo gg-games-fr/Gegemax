@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:33:44.530697+00:00",
+  "updatedAt": "2026-12-19T22:03:16.843977+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -355,7 +355,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WWLWL",
-        "away": "WWDWW"
+        "away": "DWWDW"
       }
     },
     {
@@ -385,7 +385,7 @@
       "provider": null,
       "form": {
         "home": "LWLLL",
-        "away": "WWDWW"
+        "away": "DWWDW"
       }
     },
     {
@@ -547,7 +547,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WWDWL",
-        "away": "LDLWD"
+        "away": "LLDLW"
       }
     },
     {
@@ -718,7 +718,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "DWDLL",
-        "away": "WWDWW"
+        "away": "DWWDW"
       }
     },
     {
@@ -996,7 +996,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "LDLWD",
+        "home": "LLDLW",
         "away": "LWDLW"
       }
     },
@@ -1161,7 +1161,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WWDWW",
+        "home": "DWWDW",
         "away": "DWDWD"
       }
     },
@@ -1904,6 +1904,13 @@
       "home": 0,
       "away": 7,
       "date": "2026-12-19T17:00Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937577": {
+      "home": 0,
+      "away": 6,
+      "date": "2026-12-19T20:00Z",
       "league": "Coupe de France",
       "source": "ESPN"
     }
