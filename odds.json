@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-19T11:51:52.307718+00:00",
+  "updatedAt": "2026-12-19T12:27:30.642498+00:00",
   "calendarSource": "ESPN",
   "matches": [
-    {
-      "id": "401937598",
-      "league": "Coupe de France",
-      "home": "Les Ulis",
-      "away": "St-Ouen L'Aumone",
-      "homeLogo": "",
-      "awayLogo": "",
-      "date": "2026-12-19T12:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WW",
-        "away": "WWL"
-      }
-    },
     {
       "id": "401937594",
       "league": "Coupe de France",
@@ -128,9 +113,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "date": "2026-12-19T17:00Z",
       "odds": {
-        "1": 20.0,
-        "N": 14.0,
-        "2": 1.04
+        "1": 21.0,
+        "N": 15.0,
+        "2": 1.03
       },
       "provider": "DraftKings",
       "form": {
