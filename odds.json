@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:00:13.238544+00:00",
+  "updatedAt": "2026-12-19T19:37:36.931568+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -128,9 +128,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png",
       "date": "2026-12-20T16:30Z",
       "odds": {
-        "1": 2.45,
+        "1": 2.5,
         "N": 3.25,
-        "2": 2.6
+        "2": 2.55
       },
       "provider": "DraftKings",
       "form": {
@@ -252,7 +252,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WWWLD",
-        "away": "DDLDL"
+        "away": "WDDLD"
       }
     },
     {
@@ -410,7 +410,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "DDLDL",
+        "home": "WDDLD",
         "away": "WWLLW"
       }
     },
@@ -577,7 +577,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WDDWD",
-        "away": "WWWLL"
+        "away": "LWWWL"
       }
     },
     {
@@ -615,7 +615,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WDLDW",
-        "away": "WDLLW"
+        "away": "WWDLL"
       }
     },
     {
@@ -691,7 +691,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "DWDDW",
-        "away": "LWWWW"
+        "away": "DLWWW"
       }
     },
     {
@@ -785,7 +785,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "LDLWD",
+        "home": "WLDLW",
         "away": "WLLLW"
       }
     },
@@ -918,7 +918,7 @@
       "provider": null,
       "form": {
         "home": "WWDWW",
-        "away": "DDLDL"
+        "away": "WDDLD"
       }
     },
     {
@@ -1067,7 +1067,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WWWLL",
+        "home": "LWWWL",
         "away": "WWDWL"
       }
     },
@@ -1098,7 +1098,7 @@
       "provider": null,
       "form": {
         "home": "DLLLD",
-        "away": "LDLWD"
+        "away": "WLDLW"
       }
     },
     {
@@ -1127,7 +1127,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WDLLW",
+        "home": "WWDLL",
         "away": "WWLWL"
       }
     },
@@ -1247,7 +1247,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "LWWWW",
+        "home": "DLWWW",
         "away": "LDWLL"
       }
     },
@@ -1323,7 +1323,7 @@
       "provider": null,
       "form": {
         "home": "LDLWW",
-        "away": "DDLDL"
+        "away": "WDDLD"
       }
     },
     {
