@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-19T19:37:36.931568+00:00",
+  "updatedAt": "2026-12-19T20:14:09.397875+00:00",
   "calendarSource": "ESPN",
   "matches": [
-    {
-      "id": "401937577",
-      "league": "Coupe de France",
-      "home": "Saint-Pierre Milizac",
-      "away": "Paris Saint-Germain",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-      "date": "2026-12-19T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WW",
-        "away": "WWDWW"
-      }
-    },
     {
       "id": "401937566",
       "league": "Coupe de France",
@@ -25,8 +10,12 @@
       "homeLogo": "",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
       "date": "2026-12-20T13:45Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 20.0,
+        "N": 13.0,
+        "2": 1.03
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WW",
         "away": "DDWWW"
@@ -1262,7 +1251,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WLLWW",
+        "home": "LLWWW",
         "away": "WLLWL"
       }
     },
@@ -1293,7 +1282,7 @@
       "provider": null,
       "form": {
         "home": "LWLLL",
-        "away": "DWWLL"
+        "away": "WWLLL"
       }
     },
     {
@@ -1307,7 +1296,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "DLDWW",
+        "home": "LDWWD",
         "away": "WLLWL"
       }
     },
@@ -1323,7 +1312,7 @@
       "provider": null,
       "form": {
         "home": "LDLWW",
-        "away": "WDDLD"
+        "away": "DDLDL"
       }
     },
     {
@@ -1368,7 +1357,7 @@
       "provider": null,
       "form": {
         "home": "DDWWW",
-        "away": "WWLLW"
+        "away": "WLLWL"
       }
     },
     {
