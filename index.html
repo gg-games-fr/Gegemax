@@ -139,12 +139,28 @@ function ledger(){
  entries.push([0,'Capital initial',50000,'Club virtuel'])
  return adviceLedger()+'<h2>Historique</h2><article>'+entries.map(([t,label,n,m])=>`<div class="row line"><div><b>${label}</b><br><small>${m}<br>${t?date(t):''}</small></div><b style="white-space:nowrap" class="${n<0?'loss':'green'}">${n>0?'+':''}${money(n)}</b></div>`).join('')+'</article>'
 }
+function autoSettle(){
+ try{
+ const current=JSON.parse(localStorage.getItem(key)||'[]');
+ let changed=false;
+ const next=current.map(b=>{
+ const t=feed.results?.[b.eventId];
+ if(b.done||b.express||!t||!Number.isInteger(t.home)||!Number.isInteger(t.away)||Date.now()<Date.parse(b.date))return b;
+ const k=t.home>t.away?'1':t.home<t.away?'2':'N';
+ changed=true;
+ return {...b,done:Date.now(),result:t.home+' – '+t.away+' · '+t.source+' · automatique',paid:k===b.k?payout(b):0};
+ });
+ if(changed)localStorage.setItem(key,JSON.stringify(next));
+ bets=next;
+ }catch(e){console.warn('Règlement automatique',e)}
+}
 async function load(){
  let errors=[];
  if(!window.snapshot){
  const sources=['https://raw.githubusercontent.com/gg-games-fr/Gegemax/main/odds.json','./odds.json'];
  for(const url of sources)try{const r=await fetch(url+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d.matches)||!d.matches.length)throw Error('Calendrier vide');feed=d;break}catch(e){errors.push(e.message)}
  }
+ autoSettle();
  draw();
  $('info').textContent+=' · '+feed.matches.length+' rencontres chargées'+(errors.length?' · '+errors.join('; '):'');
 }
