@@ -1,90 +1,7 @@
 {
-  "updatedAt": "2026-12-19T16:40:02.833770+00:00",
+  "updatedAt": "2026-12-19T17:16:02.761248+00:00",
   "calendarSource": "ESPN",
   "matches": [
-    {
-      "id": "401937572",
-      "league": "Coupe de France",
-      "home": "Chateaubriant",
-      "away": "Brest",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-      "date": "2026-12-19T17:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWLWL",
-        "away": "LLWWW"
-      }
-    },
-    {
-      "id": "401937576",
-      "league": "Coupe de France",
-      "home": "Lannion",
-      "away": "Le Mans",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
-      "date": "2026-12-19T17:00Z",
-      "odds": {
-        "1": 19.0,
-        "N": 15.0,
-        "2": 1.04
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "WWL",
-        "away": "LDWWD"
-      }
-    },
-    {
-      "id": "401937582",
-      "league": "Coupe de France",
-      "home": "Racing Club de France",
-      "away": "Le Havre AC",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-      "date": "2026-12-19T17:00Z",
-      "odds": {
-        "1": 3.65,
-        "N": 3.7,
-        "2": 1.87
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "WWLW",
-        "away": "WWLLL"
-      }
-    },
-    {
-      "id": "401937560",
-      "league": "Coupe de France",
-      "home": "St Paul en Jarez",
-      "away": "Troyes",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-      "date": "2026-12-19T17:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WW",
-        "away": "WLLWL"
-      }
-    },
-    {
-      "id": "401937564",
-      "league": "Coupe de France",
-      "home": "Union Cosnoise",
-      "away": "AJ Auxerre",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-      "date": "2026-12-19T17:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WW",
-        "away": "DDLDL"
-      }
-    },
     {
       "id": "401937577",
       "league": "Coupe de France",
@@ -211,9 +128,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png",
       "date": "2026-12-20T16:30Z",
       "odds": {
-        "1": 2.4,
+        "1": 2.45,
         "N": 3.25,
-        "2": 2.65
+        "2": 2.6
       },
       "provider": "DraftKings",
       "form": {
@@ -831,7 +748,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WWLWL",
-        "away": "WDLDW"
+        "away": "WWDLD"
       }
     },
     {
@@ -1225,7 +1142,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WDLDW",
+        "home": "WWDLD",
         "away": "WWDWL"
       }
     },
