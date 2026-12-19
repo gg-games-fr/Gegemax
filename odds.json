@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:35:35.413552+00:00",
+  "updatedAt": "2026-12-19T02:20:03.158630+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -26,9 +26,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7721.png",
       "date": "2026-12-19T14:30Z",
       "odds": {
-        "1": 4.8,
-        "N": 4.4,
-        "2": 1.53
+        "1": 4.7,
+        "N": 4.3,
+        "2": 1.54
       },
       "provider": "DraftKings",
       "form": {
@@ -127,8 +127,12 @@
       "homeLogo": "",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "date": "2026-12-19T17:00Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 36.0,
+        "N": 12.0,
+        "2": 1.01
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WWL",
         "away": "LDWWD"
