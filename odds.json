@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:52:52.919701+00:00",
+  "updatedAt": "2026-12-19T16:40:02.833770+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -26,7 +26,7 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "date": "2026-12-19T17:00Z",
       "odds": {
-        "1": 20.0,
+        "1": 19.0,
         "N": 15.0,
         "2": 1.04
       },
@@ -45,9 +45,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "date": "2026-12-19T17:00Z",
       "odds": {
-        "1": 3.7,
-        "N": 3.95,
-        "2": 1.8
+        "1": 3.65,
+        "N": 3.7,
+        "2": 1.87
       },
       "provider": "DraftKings",
       "form": {
@@ -1623,7 +1623,8 @@
       "provider": "DraftKings",
       "stake": 500,
       "at": "2026-12-18T14:18:34.810626+00:00",
-      "reason": "Favori du marché et meilleure forme récente"
+      "reason": "Favori du marché et meilleure forme récente",
+      "net": -500
     },
     "401937563": {
       "match": "Pontarlier – Saint-Étienne",
@@ -1634,7 +1635,8 @@
       "provider": "DraftKings",
       "stake": 500,
       "at": "2026-12-18T14:18:34.810626+00:00",
-      "reason": "Favori du marché et meilleure forme récente"
+      "reason": "Favori du marché et meilleure forme récente",
+      "net": 160
     },
     "401915357": {
       "match": "Manchester United – Bayern Munich",
@@ -1646,6 +1648,330 @@
       "stake": 500,
       "at": "2026-12-18T22:37:46.018880+00:00",
       "reason": "Favori du marché et meilleure forme récente"
+    }
+  },
+  "results": {
+    "401876384": {
+      "home": 1,
+      "away": 1,
+      "date": "2026-12-05T16:15Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876382": {
+      "home": 2,
+      "away": 1,
+      "date": "2026-12-05T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876385": {
+      "home": 0,
+      "away": 1,
+      "date": "2026-12-05T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876381": {
+      "home": 0,
+      "away": 0,
+      "date": "2026-12-05T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876379": {
+      "home": 0,
+      "away": 2,
+      "date": "2026-12-05T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876377": {
+      "home": 1,
+      "away": 2,
+      "date": "2026-12-06T14:00Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876380": {
+      "home": 4,
+      "away": 3,
+      "date": "2026-12-06T16:15Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876383": {
+      "home": 1,
+      "away": 0,
+      "date": "2026-12-06T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876370": {
+      "home": 2,
+      "away": 0,
+      "date": "2026-12-12T16:15Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876376": {
+      "home": 1,
+      "away": 0,
+      "date": "2026-12-12T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876374": {
+      "home": 0,
+      "away": 1,
+      "date": "2026-12-12T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876373": {
+      "home": 2,
+      "away": 0,
+      "date": "2026-12-12T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876371": {
+      "home": 1,
+      "away": 2,
+      "date": "2026-12-12T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876375": {
+      "home": 1,
+      "away": 1,
+      "date": "2026-12-11T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876372": {
+      "home": 2,
+      "away": 0,
+      "date": "2026-12-13T14:00Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876369": {
+      "home": 4,
+      "away": 2,
+      "date": "2026-12-13T16:15Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401876368": {
+      "home": 1,
+      "away": 2,
+      "date": "2026-12-13T19:45Z",
+      "league": "Ligue 1",
+      "source": "ESPN"
+    },
+    "401915283": {
+      "home": 0,
+      "away": 0,
+      "date": "2026-12-09T17:45Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915282": {
+      "home": 0,
+      "away": 3,
+      "date": "2026-12-09T17:45Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915367": {
+      "home": 2,
+      "away": 4,
+      "date": "2026-12-09T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915368": {
+      "home": 2,
+      "away": 1,
+      "date": "2026-12-09T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915281": {
+      "home": 2,
+      "away": 2,
+      "date": "2026-12-09T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915370": {
+      "home": 4,
+      "away": 0,
+      "date": "2026-12-09T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915369": {
+      "home": 1,
+      "away": 2,
+      "date": "2026-12-09T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915366": {
+      "home": 1,
+      "away": 1,
+      "date": "2026-12-09T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915365": {
+      "home": 0,
+      "away": 1,
+      "date": "2026-12-09T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915290": {
+      "home": 3,
+      "away": 2,
+      "date": "2026-12-08T17:45Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915372": {
+      "home": 4,
+      "away": 2,
+      "date": "2026-12-08T17:45Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915289": {
+      "home": 3,
+      "away": 3,
+      "date": "2026-12-08T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915288": {
+      "home": 0,
+      "away": 0,
+      "date": "2026-12-08T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915286": {
+      "home": 1,
+      "away": 1,
+      "date": "2026-12-08T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915285": {
+      "home": 2,
+      "away": 1,
+      "date": "2026-12-08T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915284": {
+      "home": 3,
+      "away": 5,
+      "date": "2026-12-08T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915371": {
+      "home": 1,
+      "away": 1,
+      "date": "2026-12-08T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401915287": {
+      "home": 2,
+      "away": 1,
+      "date": "2026-12-08T20:00Z",
+      "league": "Ligue des champions",
+      "source": "ESPN"
+    },
+    "401937565": {
+      "home": 3,
+      "away": 1,
+      "date": "2026-12-18T17:00Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937569": {
+      "home": 3,
+      "away": 0,
+      "date": "2026-12-18T19:45Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937571": {
+      "home": 6,
+      "away": 1,
+      "date": "2026-12-18T19:45Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937581": {
+      "home": 0,
+      "away": 8,
+      "date": "2026-12-18T19:45Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937579": {
+      "home": 1,
+      "away": 5,
+      "date": "2026-12-18T19:45Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937593": {
+      "home": 3,
+      "away": 0,
+      "date": "2026-12-18T19:45Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937563": {
+      "home": 1,
+      "away": 2,
+      "date": "2026-12-18T20:00Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937598": {
+      "home": 1,
+      "away": 0,
+      "date": "2026-12-19T12:00Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937594": {
+      "home": 2,
+      "away": 1,
+      "date": "2026-12-19T14:30Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937595": {
+      "home": 4,
+      "away": 0,
+      "date": "2026-12-19T14:30Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937561": {
+      "home": 4,
+      "away": 2,
+      "date": "2026-12-19T14:30Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
     }
   }
 }
