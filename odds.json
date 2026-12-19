@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:14:39.496063+00:00",
+  "updatedAt": "2026-12-19T19:00:13.238544+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -213,7 +213,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "LLWWW",
+        "home": "WLLWW",
         "away": "DDWWW"
       }
     },
@@ -289,7 +289,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "WLLWL",
+        "home": "WWLLW",
         "away": "WWWLL"
       }
     },
@@ -308,7 +308,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "LDWWD",
+        "home": "DLDWW",
         "away": "DDWLD"
       }
     },
@@ -347,7 +347,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "LDLWW",
-        "away": "WWLLL"
+        "away": "DWWLL"
       }
     },
     {
@@ -411,7 +411,7 @@
       "provider": null,
       "form": {
         "home": "DDLDL",
-        "away": "WLLWL"
+        "away": "WWLLW"
       }
     },
     {
@@ -426,7 +426,7 @@
       "provider": null,
       "form": {
         "home": "WLLWL",
-        "away": "WWLLL"
+        "away": "DWWLL"
       }
     },
     {
@@ -456,7 +456,7 @@
       "provider": null,
       "form": {
         "home": "WLLWL",
-        "away": "LDWWD"
+        "away": "DLDWW"
       }
     },
     {
@@ -486,7 +486,7 @@
       "provider": null,
       "form": {
         "home": "WLDWW",
-        "away": "LLWWW"
+        "away": "WLLWW"
       }
     },
     {
@@ -728,7 +728,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "WDLLW",
+        "home": "DWDLL",
         "away": "WWDWW"
       }
     },
@@ -857,7 +857,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WLLWL",
+        "home": "WWLLW",
         "away": "WLDWW"
       }
     },
@@ -887,7 +887,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "LDWWD",
+        "home": "DLDWW",
         "away": "LWLLL"
       }
     },
@@ -903,7 +903,7 @@
       "provider": null,
       "form": {
         "home": "WWLWL",
-        "away": "LLWWW"
+        "away": "WLLWW"
       }
     },
     {
@@ -947,7 +947,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WWLLL",
+        "home": "DWWLL",
         "away": "WWWLL"
       }
     },
@@ -1038,7 +1038,7 @@
       "provider": null,
       "form": {
         "home": "WWWWW",
-        "away": "WDLLW"
+        "away": "DWDLL"
       }
     },
     {
@@ -1262,7 +1262,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "LLWWW",
+        "home": "WLLWW",
         "away": "WLLWL"
       }
     },
@@ -1293,7 +1293,7 @@
       "provider": null,
       "form": {
         "home": "LWLLL",
-        "away": "WWLLL"
+        "away": "DWWLL"
       }
     },
     {
@@ -1307,7 +1307,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "LDWWD",
+        "home": "DLDWW",
         "away": "WLLWL"
       }
     },
@@ -1368,7 +1368,7 @@
       "provider": null,
       "form": {
         "home": "DDWWW",
-        "away": "WLLWL"
+        "away": "WWLLW"
       }
     },
     {
@@ -1887,6 +1887,34 @@
       "home": 4,
       "away": 2,
       "date": "2026-12-19T14:30Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937572": {
+      "home": 0,
+      "away": 1,
+      "date": "2026-12-19T17:00Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937576": {
+      "home": 0,
+      "away": 2,
+      "date": "2026-12-19T17:00Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937582": {
+      "home": 1,
+      "away": 2,
+      "date": "2026-12-19T17:00Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937560": {
+      "home": 0,
+      "away": 7,
+      "date": "2026-12-19T17:00Z",
       "league": "Coupe de France",
       "source": "ESPN"
     }
