@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:48:54.576566+00:00",
+  "updatedAt": "2026-12-19T18:14:39.496063+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -538,7 +538,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "WDWDW",
+        "home": "DWDWD",
         "away": "DLLLD"
       }
     },
@@ -1173,7 +1173,7 @@
       "provider": null,
       "form": {
         "home": "WWDWW",
-        "away": "WDWDW"
+        "away": "DWDWD"
       }
     },
     {
