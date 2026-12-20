@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:53:52.564744+00:00",
+  "updatedAt": "2026-12-20T18:48:57.002468+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -51,7 +51,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "WLDWW",
+        "home": "WWLDW",
         "away": "WLLWL"
       }
     },
@@ -304,7 +304,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WLDWW",
+        "home": "WWLDW",
         "away": "WLLWW"
       }
     },
@@ -585,7 +585,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "LDWLL",
+        "home": "LLDWL",
         "away": "WLLWW"
       }
     },
@@ -624,7 +624,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WDDWW",
-        "away": "DLDDD"
+        "away": "WWLDD"
       }
     },
     {
@@ -677,7 +677,7 @@
       "provider": null,
       "form": {
         "home": "WWLLW",
-        "away": "WLDWW"
+        "away": "WWLDW"
       }
     },
     {
@@ -811,7 +811,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "DLDDD",
+        "home": "WWLDD",
         "away": "LLLLW"
       }
     },
@@ -1067,7 +1067,7 @@
       "provider": null,
       "form": {
         "home": "DLWWW",
-        "away": "LDWLL"
+        "away": "LLDWL"
       }
     },
     {
@@ -1096,7 +1096,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WLDWW",
+        "home": "WWLDW",
         "away": "DWWDW"
       }
     },
@@ -1394,7 +1394,8 @@
       "provider": "DraftKings",
       "stake": 500,
       "at": "2026-12-19T22:35:41.888351+00:00",
-      "reason": "Favori du marché et meilleure forme récente"
+      "reason": "Favori du marché et meilleure forme récente",
+      "net": 750
     },
     "401876367": {
       "match": "Brest – Marseille",
@@ -1791,6 +1792,41 @@
       "home": 1,
       "away": 3,
       "date": "2026-12-20T13:45Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937570": {
+      "home": 2,
+      "away": 3,
+      "date": "2026-12-20T16:30Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937578": {
+      "home": 1,
+      "away": 2,
+      "date": "2026-12-20T16:30Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937583": {
+      "home": 1,
+      "away": 3,
+      "date": "2026-12-20T16:30Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937573": {
+      "home": 0,
+      "away": 6,
+      "date": "2026-12-20T16:30Z",
+      "league": "Coupe de France",
+      "source": "ESPN"
+    },
+    "401937574": {
+      "home": 1,
+      "away": 0,
+      "date": "2026-12-20T16:30Z",
       "league": "Coupe de France",
       "source": "ESPN"
     }
