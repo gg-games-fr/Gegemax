@@ -1,86 +1,7 @@
 {
-  "updatedAt": "2026-12-20T15:56:33.627592+00:00",
+  "updatedAt": "2026-12-20T16:58:19.220092+00:00",
   "calendarSource": "ESPN",
   "matches": [
-    {
-      "id": "401937570",
-      "league": "Coupe de France",
-      "home": "Bressuire",
-      "away": "Anglet Genets",
-      "homeLogo": "",
-      "awayLogo": "",
-      "date": "2026-12-20T16:30Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWLWL",
-        "away": "WWLWL"
-      }
-    },
-    {
-      "id": "401937578",
-      "league": "Coupe de France",
-      "home": "FC Fleury 91",
-      "away": "Concarneau",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png",
-      "date": "2026-12-20T16:30Z",
-      "odds": {
-        "1": 2.15,
-        "N": 3.35,
-        "2": 3.15
-      },
-      "provider": "DraftKings",
-      "form": {
-        "home": "WWLLL",
-        "away": "WWLLW"
-      }
-    },
-    {
-      "id": "401937583",
-      "league": "Coupe de France",
-      "home": "Pays de Saint-Omer",
-      "away": "Racing Besancon",
-      "homeLogo": "",
-      "awayLogo": "",
-      "date": "2026-12-20T16:30Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WW",
-        "away": "WWLWW"
-      }
-    },
-    {
-      "id": "401937573",
-      "league": "Coupe de France",
-      "home": "Riviera",
-      "away": "AS Monaco",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-      "date": "2026-12-20T16:30Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WW",
-        "away": "WLDWW"
-      }
-    },
-    {
-      "id": "401937574",
-      "league": "Coupe de France",
-      "home": "US Marseille Endoume",
-      "away": "Bourg-Peronnas",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11895.png",
-      "date": "2026-12-20T16:30Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WW",
-        "away": "WWLLL"
-      }
-    },
     {
       "id": "401937580",
       "league": "Coupe de France",
@@ -569,7 +490,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "DLLWD",
+        "home": "LWLLW",
         "away": "WLLLW"
       }
     },
@@ -1086,7 +1007,7 @@
       "provider": null,
       "form": {
         "home": "WWDWW",
-        "away": "DLLWD"
+        "away": "LWLLW"
       }
     },
     {
