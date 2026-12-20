@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-20T19:28:01.815468+00:00",
+  "updatedAt": "2026-12-20T20:04:55.700726+00:00",
   "calendarSource": "ESPN",
   "matches": [
-    {
-      "id": "401937580",
-      "league": "Coupe de France",
-      "home": "Lens",
-      "away": "Reipertswiller",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-      "awayLogo": "",
-      "date": "2026-12-20T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWLWL",
-        "away": "WW"
-      }
-    },
     {
       "id": "401876367",
       "league": "Ligue 1",
