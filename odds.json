@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:49:41.338692+00:00",
+  "updatedAt": "2026-12-20T22:26:00.362334+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -264,6 +264,21 @@
       }
     },
     {
+      "id": "401947454",
+      "league": "Coupe de France",
+      "home": "Lens",
+      "away": "AJ Auxerre",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "date": "2027-01-09T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLW",
+        "away": "WDDLD"
+      }
+    },
+    {
       "id": "401947474",
       "league": "Coupe de France",
       "home": "Les Ulis",
@@ -366,21 +381,6 @@
       "form": {
         "home": "WLLWL",
         "away": "DWWLL"
-      }
-    },
-    {
-      "id": "401947454",
-      "league": "Coupe de France",
-      "home": "TBD Home",
-      "away": "AJ Auxerre",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "",
-        "away": "WDDLD"
       }
     },
     {
@@ -696,7 +696,7 @@
       },
       "provider": "DraftKings",
       "form": {
-        "home": "WWWDW",
+        "home": "WWWWD",
         "away": "WDWDL"
       }
     },
@@ -946,7 +946,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WWLWL",
+        "home": "WWWLW",
         "away": "WLLWW"
       }
     },
@@ -1247,7 +1247,7 @@
       "provider": null,
       "form": {
         "home": "WLLLW",
-        "away": "WWWDW"
+        "away": "WWWWD"
       }
     },
     {
@@ -1382,7 +1382,7 @@
       "provider": null,
       "form": {
         "home": "LDLWD",
-        "away": "WWLWL"
+        "away": "WWWLW"
       }
     },
     {
