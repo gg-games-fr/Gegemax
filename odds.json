@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:09:26.401481+00:00",
+  "updatedAt": "2026-12-22T11:04:37.698518+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -174,13 +174,28 @@
       }
     },
     {
+      "id": "401947461",
+      "league": "Coupe de France",
+      "home": "US Marseille Endoume",
+      "away": "Lyon",
+      "homeLogo": "",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+      "date": "2027-01-08T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWW",
+        "away": "WLDWL"
+      }
+    },
+    {
       "id": "401947455",
       "league": "Coupe de France",
       "home": "Anglet Genets",
       "away": "Annecy",
       "homeLogo": "",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18066.png",
-      "date": "2027-01-09T20:00Z",
+      "date": "2027-01-09T14:00Z",
       "odds": {},
       "provider": null,
       "form": {
@@ -189,18 +204,33 @@
       }
     },
     {
-      "id": "401947473",
+      "id": "401947475",
       "league": "Coupe de France",
-      "home": "Bayonne",
-      "away": "Nice",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-      "date": "2027-01-09T20:00Z",
+      "home": "Nimes",
+      "away": "Montpellier",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7730.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
+      "date": "2027-01-09T14:00Z",
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WWWDL",
-        "away": "WLLWL"
+        "home": "WWWLW",
+        "away": "DDDWL"
+      }
+    },
+    {
+      "id": "401947453",
+      "league": "Coupe de France",
+      "home": "Strasbourg",
+      "away": "Le Havre AC",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+      "date": "2027-01-09T14:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WLLWL",
+        "away": "DWWLL"
       }
     },
     {
@@ -210,12 +240,72 @@
       "away": "Stade Rennais",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-      "date": "2027-01-09T20:00Z",
+      "date": "2027-01-09T17:00Z",
       "odds": {},
       "provider": null,
       "form": {
         "home": "WLLWW",
         "away": "WWWWL"
+      }
+    },
+    {
+      "id": "401947454",
+      "league": "Coupe de France",
+      "home": "Lens",
+      "away": "AJ Auxerre",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "date": "2027-01-09T17:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLW",
+        "away": "WDDLD"
+      }
+    },
+    {
+      "id": "401947457",
+      "league": "Coupe de France",
+      "home": "Lille",
+      "away": "Troyes",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+      "date": "2027-01-09T17:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WLWDL",
+        "away": "WWLLW"
+      }
+    },
+    {
+      "id": "401947458",
+      "league": "Coupe de France",
+      "home": "Racing Besancon",
+      "away": "Saint-Étienne",
+      "homeLogo": "",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
+      "date": "2027-01-09T17:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLW",
+        "away": "WDDWW"
+      }
+    },
+    {
+      "id": "401947459",
+      "league": "Coupe de France",
+      "home": "Stade de Reims",
+      "away": "Versailles 78",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3243.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10675.png",
+      "date": "2027-01-09T17:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWWL",
+        "away": "WWWLW"
       }
     },
     {
@@ -234,156 +324,6 @@
       }
     },
     {
-      "id": "401947472",
-      "league": "Coupe de France",
-      "home": "ES Thaon",
-      "away": "Marseille",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "DWWLW",
-        "away": "WWDWW"
-      }
-    },
-    {
-      "id": "401947476",
-      "league": "Coupe de France",
-      "home": "FC Chambly",
-      "away": "AS Monaco",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11880.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWLL",
-        "away": "WWLDW"
-      }
-    },
-    {
-      "id": "401947454",
-      "league": "Coupe de France",
-      "home": "Lens",
-      "away": "AJ Auxerre",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWLW",
-        "away": "WDDLD"
-      }
-    },
-    {
-      "id": "401947474",
-      "league": "Coupe de France",
-      "home": "Les Ulis",
-      "away": "Lorient",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWW",
-        "away": "WWWLD"
-      }
-    },
-    {
-      "id": "401947457",
-      "league": "Coupe de France",
-      "home": "Lille",
-      "away": "Troyes",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WLWDL",
-        "away": "WWLLW"
-      }
-    },
-    {
-      "id": "401947475",
-      "league": "Coupe de France",
-      "home": "Nimes",
-      "away": "Montpellier",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7730.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWLW",
-        "away": "DDDWL"
-      }
-    },
-    {
-      "id": "401947458",
-      "league": "Coupe de France",
-      "home": "Racing Besancon",
-      "away": "Saint-Étienne",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWLW",
-        "away": "WDDWW"
-      }
-    },
-    {
-      "id": "401947456",
-      "league": "Coupe de France",
-      "home": "Saint-Pryvé Saint Hilaire",
-      "away": "Sochaux",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWLW",
-        "away": "WDDWL"
-      }
-    },
-    {
-      "id": "401947459",
-      "league": "Coupe de France",
-      "home": "Stade de Reims",
-      "away": "Versailles 78",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3243.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10675.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWWL",
-        "away": "WWWLW"
-      }
-    },
-    {
-      "id": "401947453",
-      "league": "Coupe de France",
-      "home": "Strasbourg",
-      "away": "Le Havre AC",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WLLWL",
-        "away": "DWWLL"
-      }
-    },
-    {
       "id": "401947460",
       "league": "Coupe de France",
       "home": "TBD Home",
@@ -399,18 +339,78 @@
       }
     },
     {
-      "id": "401947461",
+      "id": "401947473",
       "league": "Coupe de France",
-      "home": "US Marseille Endoume",
-      "away": "Lyon",
+      "home": "Bayonne",
+      "away": "Nice",
       "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-      "date": "2027-01-09T20:00Z",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+      "date": "2027-01-10T14:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWDL",
+        "away": "WLLWL"
+      }
+    },
+    {
+      "id": "401947476",
+      "league": "Coupe de France",
+      "home": "FC Chambly",
+      "away": "AS Monaco",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11880.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+      "date": "2027-01-10T14:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLL",
+        "away": "WWLDW"
+      }
+    },
+    {
+      "id": "401947474",
+      "league": "Coupe de France",
+      "home": "Les Ulis",
+      "away": "Lorient",
+      "homeLogo": "",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "date": "2027-01-10T14:00Z",
       "odds": {},
       "provider": null,
       "form": {
         "home": "WWW",
-        "away": "WLDWL"
+        "away": "WWWLD"
+      }
+    },
+    {
+      "id": "401947456",
+      "league": "Coupe de France",
+      "home": "Saint-Pryvé Saint Hilaire",
+      "away": "Sochaux",
+      "homeLogo": "",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
+      "date": "2027-01-10T14:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLW",
+        "away": "WDDWL"
+      }
+    },
+    {
+      "id": "401947472",
+      "league": "Coupe de France",
+      "home": "ES Thaon",
+      "away": "Marseille",
+      "homeLogo": "",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+      "date": "2027-01-10T20:10Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DWWLW",
+        "away": "WWDWW"
       }
     },
     {
