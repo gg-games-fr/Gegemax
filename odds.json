@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:38:56.678889+00:00",
+  "updatedAt": "2026-12-22T14:35:02.131262+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -371,16 +371,16 @@
     {
       "id": "401947474",
       "league": "Coupe de France",
-      "home": "Les Ulis",
-      "away": "Lorient",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "home": "Lorient",
+      "away": "Les Ulis",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "awayLogo": "",
       "date": "2027-01-10T14:00Z",
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WWW",
-        "away": "WWWLD"
+        "home": "WWWLD",
+        "away": "WWW"
       }
     },
     {
