@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:51:56.663819+00:00",
+  "updatedAt": "2026-12-23T16:37:13.636614+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -219,6 +219,21 @@
       }
     },
     {
+      "id": "401947460",
+      "league": "Coupe de France",
+      "home": "Clermont Foot",
+      "away": "Le Mans",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+      "date": "2027-01-09T14:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DDLWL",
+        "away": "DLDWW"
+      }
+    },
+    {
       "id": "401947453",
       "league": "Coupe de France",
       "home": "Strasbourg",
@@ -321,21 +336,6 @@
       "form": {
         "home": "WWWLL",
         "away": "DWWDW"
-      }
-    },
-    {
-      "id": "401947460",
-      "league": "Coupe de France",
-      "home": "TBD Home",
-      "away": "Le Mans",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
-      "date": "2027-01-09T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "",
-        "away": "DLDWW"
       }
     },
     {
