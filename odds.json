@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:46:01.484475+00:00",
+  "updatedAt": "2026-12-24T08:41:15.644986+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -336,81 +336,6 @@
       "form": {
         "home": "WWWLL",
         "away": "DWWDW"
-      }
-    },
-    {
-      "id": "401947473",
-      "league": "Coupe de France",
-      "home": "Bayonne",
-      "away": "Nice",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-      "date": "2027-01-10T14:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWDL",
-        "away": "WLLWL"
-      }
-    },
-    {
-      "id": "401947476",
-      "league": "Coupe de France",
-      "home": "FC Chambly",
-      "away": "AS Monaco",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11880.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-      "date": "2027-01-10T14:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWLL",
-        "away": "WWLDW"
-      }
-    },
-    {
-      "id": "401947474",
-      "league": "Coupe de France",
-      "home": "Lorient",
-      "away": "Les Ulis",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-      "awayLogo": "",
-      "date": "2027-01-10T14:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWLD",
-        "away": "WWW"
-      }
-    },
-    {
-      "id": "401947456",
-      "league": "Coupe de France",
-      "home": "Saint-Pryvé Saint Hilaire",
-      "away": "Sochaux",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
-      "date": "2027-01-10T14:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWLW",
-        "away": "WDDWL"
-      }
-    },
-    {
-      "id": "401947472",
-      "league": "Coupe de France",
-      "home": "ES Thaon",
-      "away": "Marseille",
-      "homeLogo": "",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-      "date": "2027-01-10T20:10Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "DWWLW",
-        "away": "WWDWW"
       }
     },
     {
