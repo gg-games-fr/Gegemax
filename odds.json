@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:41:09.666969+00:00",
+  "updatedAt": "2026-12-24T00:22:44.910491+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -421,8 +421,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "date": "2027-01-15T19:45Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 2.3,
+        "N": 3.4,
+        "2": 3.0
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WWDWW",
         "away": "WLWDL"
@@ -436,8 +440,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "date": "2027-01-16T16:15Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 12.0,
+        "N": 7.5,
+        "2": 1.17
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "LWLLL",
         "away": "DWWDW"
@@ -451,8 +459,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
       "date": "2027-01-16T19:45Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 2.55,
+        "N": 3.55,
+        "2": 2.55
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WDDLD",
         "away": "WWLLW"
@@ -466,8 +478,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "date": "2027-01-16T19:45Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 1.54,
+        "N": 4.3,
+        "2": 5.25
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WLLWL",
         "away": "DWWLL"
@@ -481,8 +497,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "date": "2027-01-16T19:45Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 2.1,
+        "N": 3.75,
+        "2": 3.05
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WWWWL",
         "away": "WWWLW"
@@ -496,8 +516,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
       "date": "2027-01-16T19:45Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 1.71,
+        "N": 3.85,
+        "2": 4.5
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WLLWL",
         "away": "DLDWW"
@@ -511,8 +535,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
       "date": "2027-01-17T14:00Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 1.65,
+        "N": 4.2,
+        "2": 4.4
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "LLDLW",
         "away": "LDLWD"
@@ -526,8 +554,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
       "date": "2027-01-17T16:15Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 1.62,
+        "N": 4.1,
+        "2": 4.8
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WWLDW",
         "away": "WLLWW"
@@ -541,8 +573,12 @@
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
       "date": "2027-01-17T19:45Z",
-      "odds": {},
-      "provider": null,
+      "odds": {
+        "1": 1.8,
+        "N": 3.6,
+        "2": 4.2
+      },
+      "provider": "DraftKings",
       "form": {
         "home": "WLDWL",
         "away": "WWWLD"
@@ -1429,6 +1465,126 @@
         "home": "WLDWL",
         "away": "WLWDL"
       }
+    },
+    {
+      "id": "401876331",
+      "league": "Ligue 1",
+      "home": "AJ Auxerre",
+      "away": "AS Monaco",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+      "date": "2027-02-06T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WDDLD",
+        "away": "WWLDW"
+      }
+    },
+    {
+      "id": "401876330",
+      "league": "Ligue 1",
+      "home": "Le Havre AC",
+      "away": "Toulouse",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "date": "2027-02-06T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "DWWLL",
+        "away": "LDLWD"
+      }
+    },
+    {
+      "id": "401876329",
+      "league": "Ligue 1",
+      "home": "Lens",
+      "away": "Angers",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+      "date": "2027-02-06T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLW",
+        "away": "LWLLL"
+      }
+    },
+    {
+      "id": "401876328",
+      "league": "Ligue 1",
+      "home": "Lorient",
+      "away": "Le Mans",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+      "date": "2027-02-06T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLD",
+        "away": "DLDWW"
+      }
+    },
+    {
+      "id": "401876327",
+      "league": "Ligue 1",
+      "home": "Nice",
+      "away": "Brest",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+      "date": "2027-02-06T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WLLWL",
+        "away": "WLLWW"
+      }
+    },
+    {
+      "id": "401876326",
+      "league": "Ligue 1",
+      "home": "Stade Rennais",
+      "away": "Lyon",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+      "date": "2027-02-06T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWWL",
+        "away": "WLDWL"
+      }
+    },
+    {
+      "id": "401876325",
+      "league": "Ligue 1",
+      "home": "Strasbourg",
+      "away": "Paris FC",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+      "date": "2027-02-06T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WLLWL",
+        "away": "LLDLW"
+      }
+    },
+    {
+      "id": "401876324",
+      "league": "Ligue 1",
+      "home": "Troyes",
+      "away": "Lille",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "date": "2027-02-06T20:00Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWLLW",
+        "away": "WLWDL"
+      }
     }
   ],
   "advice": {
@@ -1631,6 +1787,28 @@
       "provider": "DraftKings",
       "stake": 500,
       "at": "2026-12-20T15:56:33.627592+00:00",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401876355": {
+      "match": "Marseille – Lille",
+      "league": "Ligue 1",
+      "date": "2027-01-15T19:45Z",
+      "pick": "1",
+      "odds": 2.3,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-24T00:22:44.910491+00:00",
+      "reason": "Favori du marché et meilleure forme récente"
+    },
+    "401876358": {
+      "match": "Angers – Paris Saint-Germain",
+      "league": "Ligue 1",
+      "date": "2027-01-16T16:15Z",
+      "pick": "2",
+      "odds": 1.17,
+      "provider": "DraftKings",
+      "stake": 500,
+      "at": "2026-12-24T00:22:44.910491+00:00",
       "reason": "Favori du marché et meilleure forme récente"
     }
   },
