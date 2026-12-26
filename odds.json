@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:23:15.969212+00:00",
+  "updatedAt": "2026-12-26T22:59:29.337047+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -612,9 +612,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
       "date": "2027-01-19T17:45Z",
       "odds": {
-        "1": 1.62,
-        "N": 4.4,
-        "2": 4.5
+        "1": 1.59,
+        "N": 4.5,
+        "2": 4.6
       },
       "provider": "DraftKings",
       "form": {
@@ -695,7 +695,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "LWDLD",
-        "away": "WWDLL"
+        "away": "DWWDL"
       }
     },
     {
@@ -828,7 +828,7 @@
       "provider": "DraftKings",
       "form": {
         "home": "WWWLW",
-        "away": "WWDLD"
+        "away": "WWWDL"
       }
     },
     {
@@ -1207,7 +1207,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WWDLL",
+        "home": "DWWDL",
         "away": "WWWLW"
       }
     },
@@ -1222,7 +1222,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WWDLD",
+        "home": "WWWDL",
         "away": "WWWDW"
       }
     },
