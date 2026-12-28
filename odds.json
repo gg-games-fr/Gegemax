@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:59:42.530167+00:00",
+  "updatedAt": "2026-12-28T00:57:08.928821+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -1072,7 +1072,7 @@
       "odds": {},
       "provider": null,
       "form": {
-        "home": "WWLDD",
+        "home": "DWWLD",
         "away": "LLLLW"
       }
     },
