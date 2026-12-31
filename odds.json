@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:22:06.583943+00:00",
+  "updatedAt": "2026-12-31T20:59:00.546351+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -11,9 +11,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
       "date": "2027-01-02T16:00Z",
       "odds": {
-        "1": 2.7,
+        "1": 2.75,
         "N": 3.6,
-        "2": 2.5
+        "2": 2.45
       },
       "provider": "DraftKings",
       "form": {
@@ -31,7 +31,7 @@
       "date": "2027-01-02T20:00Z",
       "odds": {
         "1": 1.95,
-        "N": 3.85,
+        "N": 3.8,
         "2": 3.65
       },
       "provider": "DraftKings",
@@ -87,8 +87,8 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
       "date": "2027-01-02T20:00Z",
       "odds": {
-        "1": 3.55,
-        "N": 3.85,
+        "1": 3.45,
+        "N": 3.9,
         "2": 2.0
       },
       "provider": "DraftKings",
@@ -126,8 +126,8 @@
       "date": "2027-01-03T16:15Z",
       "odds": {
         "1": 1.95,
-        "N": 3.55,
-        "2": 3.8
+        "N": 3.6,
+        "2": 3.85
       },
       "provider": "DraftKings",
       "form": {
@@ -145,7 +145,7 @@
       "date": "2027-01-03T16:15Z",
       "odds": {
         "1": 1.34,
-        "N": 5.25,
+        "N": 5.5,
         "2": 8.5
       },
       "provider": "DraftKings",
@@ -163,9 +163,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "date": "2027-01-03T19:45Z",
       "odds": {
-        "1": 4.8,
+        "1": 4.9,
         "N": 4.6,
-        "2": 1.59
+        "2": 1.61
       },
       "provider": "DraftKings",
       "form": {
@@ -1608,12 +1608,42 @@
       "away": "Strasbourg",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-      "date": "2027-02-13T20:00Z",
+      "date": "2027-02-13T19:45Z",
       "odds": {},
       "provider": null,
       "form": {
         "home": "WDDLD",
         "away": "WLLWL"
+      }
+    },
+    {
+      "id": "401876318",
+      "league": "Ligue 1",
+      "home": "Lorient",
+      "away": "Le Havre AC",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+      "date": "2027-02-13T19:45Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "WWWLD",
+        "away": "DWWLL"
+      }
+    },
+    {
+      "id": "401876315",
+      "league": "Ligue 1",
+      "home": "Paris FC",
+      "away": "Troyes",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+      "date": "2027-02-13T19:45Z",
+      "odds": {},
+      "provider": null,
+      "form": {
+        "home": "LLDLW",
+        "away": "WWLLW"
       }
     },
     {
@@ -1662,21 +1692,6 @@
       }
     },
     {
-      "id": "401876318",
-      "league": "Ligue 1",
-      "home": "Lorient",
-      "away": "Le Havre AC",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-      "date": "2027-02-13T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "WWWLD",
-        "away": "DWWLL"
-      }
-    },
-    {
       "id": "401876317",
       "league": "Ligue 1",
       "home": "Lyon",
@@ -1704,36 +1719,6 @@
       "form": {
         "home": "WWDWW",
         "away": "LWLLL"
-      }
-    },
-    {
-      "id": "401876315",
-      "league": "Ligue 1",
-      "home": "Paris FC",
-      "away": "Troyes",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-      "date": "2027-02-13T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "LLDLW",
-        "away": "WWLLW"
-      }
-    },
-    {
-      "id": "401876314",
-      "league": "Ligue 1",
-      "home": "Toulouse",
-      "away": "AS Monaco",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-      "date": "2027-02-13T20:00Z",
-      "odds": {},
-      "provider": null,
-      "form": {
-        "home": "LDLWD",
-        "away": "WWLDW"
       }
     }
   ],
