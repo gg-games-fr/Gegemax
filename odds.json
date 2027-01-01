@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:39:19.130764+00:00",
+  "updatedAt": "2027-01-01T17:46:52.001385+00:00",
   "calendarSource": "ESPN",
   "matches": [
     {
@@ -49,9 +49,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
       "date": "2027-01-02T20:00Z",
       "odds": {
-        "1": 1.71,
-        "N": 3.75,
-        "2": 5.0
+        "1": 1.62,
+        "N": 3.9,
+        "2": 5.75
       },
       "provider": "DraftKings",
       "form": {
@@ -125,9 +125,9 @@
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "date": "2027-01-03T16:15Z",
       "odds": {
-        "1": 1.95,
-        "N": 3.6,
-        "2": 3.85
+        "1": 1.91,
+        "N": 3.65,
+        "2": 4.0
       },
       "provider": "DraftKings",
       "form": {
